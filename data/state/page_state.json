@@ -1,47 +1,47 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-11-28T10:22:23Z",
-  "techconnect-aideathon-site": "2026-11-28T10:22:23Z",
-  "ctftime-ph": "2026-11-28T10:22:23Z",
-  "inquirer-tech": "2026-11-28T10:22:23Z",
-  "bitpinas": "2026-11-28T10:22:23Z",
-  "bitpinas-hackathon-tag": "2026-11-28T10:22:23Z",
-  "newsbytes": "2026-11-28T10:22:23Z",
-  "tribune": "2026-11-28T10:22:23Z",
-  "mindanao-gold-star": "2026-11-28T10:22:23Z",
-  "sunstar-hackathon-tag": "2026-11-28T10:22:23Z",
-  "cebu-daily-news": "2026-11-28T10:22:23Z",
-  "the-post": "2026-11-28T10:22:23Z",
-  "insiderph": "2026-11-28T10:22:23Z",
-  "pna-home": "2026-11-28T10:22:23Z",
-  "dost-asti": "2026-11-28T10:22:23Z",
-  "devcon": "2026-11-28T10:22:23Z",
-  "circuitrocks-events": "2026-11-28T10:22:23Z",
-  "rtu": "2026-11-28T10:22:23Z",
-  "upm": "2026-11-28T10:22:23Z",
-  "national-u": "2026-11-28T10:22:23Z",
-  "feutech": "2026-11-28T10:22:23Z",
-  "slu": "2026-11-28T10:22:23Z",
-  "hau": "2026-11-28T10:22:23Z",
-  "bicol-u": "2026-11-28T10:22:23Z",
-  "cit-u": "2026-11-28T10:22:23Z",
-  "su": "2026-11-28T10:22:23Z",
-  "chmsu": "2026-11-28T10:22:23Z",
-  "antique-spride": "2026-11-28T10:22:23Z",
-  "gsu-cst": "2026-11-28T10:22:23Z",
-  "uptacloban": "2026-11-28T10:22:23Z",
-  "vsu": "2026-11-28T10:22:23Z",
-  "adzu": "2026-11-28T10:22:23Z",
-  "imcc": "2026-11-28T10:22:23Z",
-  "upmin": "2026-11-28T10:22:23Z",
-  "usep-ic": "2026-11-28T10:22:23Z",
-  "usm": "2026-11-28T10:22:23Z",
-  "ndmc": "2026-11-28T10:22:23Z",
-  "carsu": "2026-11-28T10:22:23Z"
+  "tcon9-site": "2026-11-28T18:55:20Z",
+  "techconnect-aideathon-site": "2026-11-28T18:55:20Z",
+  "ctftime-ph": "2026-11-28T18:55:20Z",
+  "inquirer-tech": "2026-11-28T18:55:20Z",
+  "bitpinas": "2026-11-28T18:55:20Z",
+  "bitpinas-hackathon-tag": "2026-11-28T18:55:20Z",
+  "newsbytes": "2026-11-28T18:55:20Z",
+  "tribune": "2026-11-28T18:55:20Z",
+  "mindanao-gold-star": "2026-11-28T18:55:20Z",
+  "sunstar-hackathon-tag": "2026-11-28T18:55:20Z",
+  "cebu-daily-news": "2026-11-28T18:55:20Z",
+  "the-post": "2026-11-28T18:55:20Z",
+  "insiderph": "2026-11-28T18:55:20Z",
+  "pna-home": "2026-11-28T18:55:20Z",
+  "dost-asti": "2026-11-28T18:55:20Z",
+  "devcon": "2026-11-28T18:55:20Z",
+  "circuitrocks-events": "2026-11-28T18:55:20Z",
+  "rtu": "2026-11-28T18:55:20Z",
+  "upm": "2026-11-28T18:55:20Z",
+  "national-u": "2026-11-28T18:55:20Z",
+  "feutech": "2026-11-28T18:55:20Z",
+  "slu": "2026-11-28T18:55:20Z",
+  "hau": "2026-11-28T18:55:20Z",
+  "bicol-u": "2026-11-28T18:55:20Z",
+  "cit-u": "2026-11-28T18:55:20Z",
+  "su": "2026-11-28T18:55:20Z",
+  "chmsu": "2026-11-28T18:55:20Z",
+  "antique-spride": "2026-11-28T18:55:20Z",
+  "gsu-cst": "2026-11-28T18:55:20Z",
+  "uptacloban": "2026-11-28T18:55:20Z",
+  "vsu": "2026-11-28T18:55:20Z",
+  "adzu": "2026-11-28T18:55:20Z",
+  "imcc": "2026-11-28T18:55:20Z",
+  "upmin": "2026-11-28T18:55:20Z",
+  "usep-ic": "2026-11-28T18:55:20Z",
+  "usm": "2026-11-28T18:55:20Z",
+  "ndmc": "2026-11-28T18:55:20Z",
+  "carsu": "2026-11-28T18:55:20Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-11-28T01:57:15Z"
+   "fetched_at": "2026-11-28T18:55:20Z"
   },
   "newsbytes": {
    "home_at": "2026-11-28T01:57:15Z",
@@ -208,7 +208,7 @@
    "search_at": "2026-11-28T10:22:23Z"
   },
   "imcc": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": true,
    "feeds": [
     "https://imcc.edu.ph/feed/"
@@ -216,16 +216,15 @@
    "search_at": "2026-11-28T10:22:23Z"
   },
   "upmin": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": true,
    "feeds": [
     "https://upmin.edu.ph/feed/"
    ],
-   "search_at": "2026-11-27T18:56:19Z",
-   "home_error": "https://upmin.edu.ph/: HTTP 403"
+   "search_at": "2026-11-27T18:56:19Z"
   },
   "usep-ic": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": true,
    "feeds": [
     "https://usep.edu.ph/ic/feed/"
@@ -233,7 +232,7 @@
    "search_at": "2026-11-27T18:56:19Z"
   },
   "usm": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": true,
    "feeds": [
     "https://www.usm.edu.ph/feed/"
@@ -241,14 +240,14 @@
    "search_at": "2026-11-27T18:56:19Z"
   },
   "ndmc": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": false,
    "feeds": [
     "https://www.ndmc.edu.ph/rss.xml"
    ]
   },
   "carsu": {
-   "home_at": "2026-11-22T11:17:31Z",
+   "home_at": "2026-11-28T18:55:20Z",
    "wordpress": true,
    "feeds": [
     "https://www.carsu.edu.ph/feed/"

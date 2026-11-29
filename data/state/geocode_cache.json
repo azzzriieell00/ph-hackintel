@@ -111,5 +111,14 @@
    "display_name": "Valencia, Bukidnon, Northern Mindanao, 8709, Philippines"
   }
  ],
- "dream weavers hotel koronadal philippines": []
+ "dream weavers hotel koronadal philippines": [],
+ "baguio cordillera philippines": [
+  {
+   "lat": 16.411986,
+   "lon": 120.5933878,
+   "category": "boundary",
+   "type": "administrative",
+   "display_name": "Baguio, Cordillera Administrative Region, 2600, Philippines"
+  }
+ ]
 }

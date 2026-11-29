@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:43:03Z",
+ "generated_at": "2026-11-29T17:46:53Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -12,12 +12,6 @@
    "id": "cyber-hunt-ctf-league-zamboanga-2026",
    "url": null,
    "reason": "finished more than 62 days ago"
-  },
-  {
-   "name": "2026 NASA Space Apps Challenge",
-   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
-   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
-   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
   },
   {
    "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
@@ -54,6 +48,12 @@
    "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
    "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
    "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "2026 NASA Space Apps Challenge",
+   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
+   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
+   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
   },
   {
    "name": "ASEAN AI Hackathon",

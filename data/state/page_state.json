@@ -1,43 +1,43 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-11-29T08:43:03Z",
-  "techconnect-aideathon-site": "2026-11-29T08:43:03Z",
-  "ctftime-ph": "2026-11-29T08:43:03Z",
-  "inquirer-tech": "2026-11-29T08:43:03Z",
-  "bitpinas": "2026-11-29T08:43:03Z",
-  "bitpinas-hackathon-tag": "2026-11-29T08:43:03Z",
-  "newsbytes": "2026-11-29T08:43:03Z",
-  "tribune": "2026-11-29T08:43:03Z",
-  "mindanao-gold-star": "2026-11-29T08:43:03Z",
-  "sunstar-hackathon-tag": "2026-11-29T08:43:03Z",
-  "cebu-daily-news": "2026-11-29T08:43:03Z",
-  "the-post": "2026-11-29T08:43:03Z",
-  "insiderph": "2026-11-29T08:43:03Z",
-  "pna-home": "2026-11-29T08:43:03Z",
-  "dost-asti": "2026-11-29T08:43:03Z",
-  "devcon": "2026-11-29T08:43:03Z",
-  "circuitrocks-events": "2026-11-29T08:43:03Z",
-  "rtu": "2026-11-29T08:43:03Z",
-  "upm": "2026-11-29T08:43:03Z",
-  "national-u": "2026-11-29T08:43:03Z",
-  "feutech": "2026-11-29T08:43:03Z",
-  "slu": "2026-11-29T08:43:03Z",
-  "hau": "2026-11-29T08:43:03Z",
-  "bicol-u": "2026-11-29T08:43:03Z",
-  "cit-u": "2026-11-29T08:43:03Z",
-  "su": "2026-11-29T08:43:03Z",
-  "chmsu": "2026-11-29T08:43:03Z",
-  "antique-spride": "2026-11-29T08:43:03Z",
-  "gsu-cst": "2026-11-29T08:43:03Z",
-  "uptacloban": "2026-11-29T08:43:03Z",
-  "vsu": "2026-11-29T08:43:03Z",
-  "adzu": "2026-11-29T08:43:03Z",
-  "imcc": "2026-11-29T08:43:03Z",
-  "upmin": "2026-11-29T08:43:03Z",
-  "usep-ic": "2026-11-29T08:43:03Z",
-  "usm": "2026-11-29T08:43:03Z",
-  "ndmc": "2026-11-29T08:43:03Z",
-  "carsu": "2026-11-29T08:43:03Z"
+  "tcon9-site": "2026-11-29T17:46:53Z",
+  "techconnect-aideathon-site": "2026-11-29T17:46:53Z",
+  "ctftime-ph": "2026-11-29T17:46:53Z",
+  "inquirer-tech": "2026-11-29T17:46:53Z",
+  "bitpinas": "2026-11-29T17:46:53Z",
+  "bitpinas-hackathon-tag": "2026-11-29T17:46:53Z",
+  "newsbytes": "2026-11-29T17:46:53Z",
+  "tribune": "2026-11-29T17:46:53Z",
+  "mindanao-gold-star": "2026-11-29T17:46:53Z",
+  "sunstar-hackathon-tag": "2026-11-29T17:46:53Z",
+  "cebu-daily-news": "2026-11-29T17:46:53Z",
+  "the-post": "2026-11-29T17:46:53Z",
+  "insiderph": "2026-11-29T17:46:53Z",
+  "pna-home": "2026-11-29T17:46:53Z",
+  "dost-asti": "2026-11-29T17:46:53Z",
+  "devcon": "2026-11-29T17:46:53Z",
+  "circuitrocks-events": "2026-11-29T17:46:53Z",
+  "rtu": "2026-11-29T17:46:53Z",
+  "upm": "2026-11-29T17:46:53Z",
+  "national-u": "2026-11-29T17:46:53Z",
+  "feutech": "2026-11-29T17:46:53Z",
+  "slu": "2026-11-29T17:46:53Z",
+  "hau": "2026-11-29T17:46:53Z",
+  "bicol-u": "2026-11-29T17:46:53Z",
+  "cit-u": "2026-11-29T17:46:53Z",
+  "su": "2026-11-29T17:46:53Z",
+  "chmsu": "2026-11-29T17:46:53Z",
+  "antique-spride": "2026-11-29T17:46:53Z",
+  "gsu-cst": "2026-11-29T17:46:53Z",
+  "uptacloban": "2026-11-29T17:46:53Z",
+  "vsu": "2026-11-29T17:46:53Z",
+  "adzu": "2026-11-29T17:46:53Z",
+  "imcc": "2026-11-29T17:46:53Z",
+  "upmin": "2026-11-29T17:46:53Z",
+  "usep-ic": "2026-11-29T17:46:53Z",
+  "usm": "2026-11-29T17:46:53Z",
+  "ndmc": "2026-11-29T17:46:53Z",
+  "carsu": "2026-11-29T17:46:53Z"
  },
  "_sites": {
   "ctftime-ph": {
@@ -98,7 +98,7 @@
    "feeds": []
   },
   "circuitrocks-events": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": true,
    "feeds": [
     "https://event.circuit.rocks/feed/"
@@ -106,43 +106,45 @@
    "search_at": "2026-11-29T08:43:03Z"
   },
   "rtu": {
-   "home_at": "2026-11-28T10:22:23Z",
-   "wordpress": false,
-   "feeds": [],
-   "search_at": "2026-11-27T08:24:26Z"
+   "home_at": "2026-11-29T17:46:53Z",
+   "wordpress": true,
+   "feeds": [
+    "https://www.rtu.edu.ph/feed/"
+   ],
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "upm": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": true,
    "feeds": [
     "https://www.upm.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "national-u": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "home_error": "https://www.national-u.edu.ph/: HTTP 403"
   },
   "feutech": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": false,
    "feeds": []
   },
   "slu": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": true,
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "hau": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": false,
    "feeds": []
   },
   "bicol-u": {
-   "home_at": "2026-11-28T10:22:23Z",
+   "home_at": "2026-11-29T17:46:53Z",
    "wordpress": true,
    "feeds": [
     "https://bicol-u.edu.ph/feed/"
@@ -177,7 +179,7 @@
    "feeds": [
     "https://antiquespride.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "gsu-cst": {
    "home_at": "2026-11-29T00:35:58Z",
@@ -185,7 +187,7 @@
    "feeds": [
     "https://cst.gsu.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "uptacloban": {
    "home_at": "2026-11-29T00:35:58Z",
@@ -193,7 +195,7 @@
    "feeds": [
     "https://www.uptacloban.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "vsu": {
    "home_at": "2026-11-29T00:35:58Z",
@@ -206,7 +208,7 @@
    "feeds": [
     "https://adzu.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "imcc": {
    "home_at": "2026-11-28T18:55:20Z",
@@ -214,7 +216,7 @@
    "feeds": [
     "https://imcc.edu.ph/feed/"
    ],
-   "search_at": "2026-11-28T10:22:23Z"
+   "search_at": "2026-11-29T17:46:53Z"
   },
   "upmin": {
    "home_at": "2026-11-28T18:55:20Z",
@@ -606,8 +608,8 @@
    ]
   },
   "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
-   "hash": "ee4278040e61ed3c",
-   "at": "2026-11-28T10:22:23Z",
+   "hash": "e467674c264fe641",
+   "at": "2026-11-29T17:46:53Z",
    "events": [
     {
      "name": "HackForGov 5 – Cordillera Regional Competition",
@@ -615,7 +617,7 @@
      "mode": "onsite",
      "venue": "Paragon Hotel",
      "city": "Baguio City",
-     "province": "Cordillera Administrative Region",
+     "province": "Cordillera",
      "country": "Philippines",
      "lat": null,
      "lon": null,
@@ -625,18 +627,19 @@
      "deadline_is_estimate": true,
      "eligibility": null,
      "themes": [
-      "Decoding Youth Innovation, Anchoring One Nation’s Digital De",
       "network security",
       "web security",
       "cryptography",
-      "incident response"
+      "incident response",
+      "cyber resilience",
+      "digital defense"
      ],
      "prize": null,
      "registration_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
      "official_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-     "registration_closed": null,
+     "registration_closed": true,
      "category": "ctf",
-     "results": "Saint Louis University (SLU) team Fable4 won the championship title, outpacing 12 other teams.",
+     "results": "Team Fable4 from Saint Louis University (SLU) won the championship.",
      "ai_checks": null,
      "extraction": "llm"
     }
@@ -1010,7 +1013,7 @@
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  },
  "https://su.edu.ph/news/su-places-third-in-hackforgov-5-nir-regional-competition/": {
@@ -1086,7 +1089,7 @@
   "found": 0
  },
  "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-holds-chancellorship-turnover-ceremony/": {
@@ -1138,7 +1141,7 @@
   "found": 0
  },
  "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  },
  "https://www.slu.edu.ph/2026/10/16/slu-students-win-all-categories-of-dost-cordi-inspire-regional-innovation-challenge/": {
@@ -1204,19 +1207,19 @@
   }
  },
  "https://www.feutech.edu.ph/content/features/feu-tech-crowned-champion-at-national-cybersecurity-ctf-tournament": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 2
  },
  "https://www.feutech.edu.ph/content/features/feu-tech-students-are-champions-of-digitalization-at-bpi-data-wave-2025": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/5-study-hacks-perfect-for-college-students": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 0
  },
  "https://mindanaogoldstardaily.com/msu-gensans-pwngenius-wins-region-xii-hackforgov-2026-grand-championship": {
@@ -1240,7 +1243,7 @@
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/": {
-  "checked": "2026-11-28T10:22:23Z",
+  "checked": "2026-11-29T17:46:53Z",
   "found": 1
  }
 }

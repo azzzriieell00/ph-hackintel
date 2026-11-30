@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:13:30Z",
+ "generated_at": "2026-11-30T21:26:00Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -11,6 +11,18 @@
    "name": "Provincial Cyber Hunt CTF League 2026, Zamboanga City leg",
    "id": "cyber-hunt-ctf-league-zamboanga-2026",
    "url": null,
+   "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "2026 NASA Space Apps Challenge",
+   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
+   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
+   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
+  },
+  {
+   "name": "HackForGov 5 – Cordillera Regional Competition",
+   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
+   "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
    "reason": "finished more than 62 days ago"
   },
   {
@@ -42,18 +54,6 @@
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "url": "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies",
    "reason": "no deadline or event date"
-  },
-  {
-   "name": "HackForGov 5 – Cordillera Regional Competition",
-   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
-   "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-   "reason": "finished more than 62 days ago"
-  },
-  {
-   "name": "2026 NASA Space Apps Challenge",
-   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
-   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
-   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
   },
   {
    "name": "ASEAN AI Hackathon",

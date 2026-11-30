@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T08:13:30Z",
+ "generated_at": "2026-11-30T21:26:00Z",
  "generator": "PH HackIntel pipeline 2.0",
  "offline_run": false,
  "llm_enabled": true,
  "llm": {
   "provider": "gemini",
-  "model": null,
+  "model": "models/gemini-3.5-flash-lite",
   "chain": [
    {
     "provider": "gemini",
-    "model": null,
-    "requests_this_run": 0,
-    "requests_today": 0,
+    "model": "models/gemini-3.5-flash-lite",
+    "requests_this_run": 1,
+    "requests_today": 1,
     "paused_until": null,
     "skipped": null
    },
@@ -40,8 +40,8 @@
     "skipped": null
    }
   ],
-  "requests_this_run": 0,
-  "requests_today": 0,
+  "requests_this_run": 1,
+  "requests_today": 1,
   "daily_cap": 120,
   "stopped": null
  },
@@ -49,15 +49,15 @@
   "sources_total": 38,
   "sources_scanned": 38,
   "sources_skipped": 0,
-  "pages_opened": 1,
+  "pages_opened": 4,
   "queued_from_earlier": 0,
-  "links_considered": 5,
-  "duration_s": 181.0,
+  "links_considered": 6,
+  "duration_s": 292.8,
   "pending_links": 0,
   "feeds_known": 21,
-  "ai_pages_read": 0,
+  "ai_pages_read": 1,
   "ai_cache_hits": 3,
-  "candidates": 10
+  "candidates": 11
  },
  "sources": [
   {
@@ -99,7 +99,7 @@
    "url": "https://ctftime.org/api/v1/events/",
    "errors": [],
    "notes": [
-    "not due yet; events from the last read are carried over"
+    "79 CTFs listed in the window, 0 onsite in the Philippines"
    ],
    "found": 0,
    "pages": 0,
@@ -164,7 +164,9 @@
    "type": "site",
    "url": "https://newsbytes.ph/",
    "errors": [],
-   "notes": [],
+   "notes": [
+    "site search skipped: HTTP 525"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -205,9 +207,9 @@
    "notes": [
     "no feed found; reading homepage links once a day"
    ],
-   "found": 0,
-   "pages": 0,
-   "ai_read": 0,
+   "found": 1,
+   "pages": 1,
+   "ai_read": 1,
    "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [],
@@ -223,10 +225,11 @@
    "errors": [],
    "notes": [],
    "found": 0,
-   "pages": 0,
+   "pages": 2,
    "ai_read": 0,
    "ai_cache_hits": 0,
    "deferred": 0,
+   "old_pages_skipped": 2,
    "ok": true,
    "needs_llm": 0,
    "leads": 0
@@ -236,8 +239,12 @@
    "name": "Cebu Daily News",
    "type": "site",
    "url": "https://cebudailynews.inquirer.net/",
-   "errors": [],
-   "notes": [],
+   "errors": [
+    "https://cebudailynews.inquirer.net/: HTTP 403"
+   ],
+   "notes": [
+    "site search skipped: HTTP 403"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -246,7 +253,7 @@
    "feeds": [
     "https://cebudailynews.inquirer.net/feed/"
    ],
-   "ok": true,
+   "ok": false,
    "needs_llm": 0,
    "leads": 0
   },
@@ -312,9 +319,12 @@
    "type": "site",
    "url": "https://asti.dost.gov.ph/",
    "errors": [
+    "https://asti.dost.gov.ph/: robots.txt could not be read",
     "https://asti.dost.gov.ph/feed/: robots.txt could not be read"
    ],
-   "notes": [],
+   "notes": [
+    "site search skipped: robots.txt could not be read"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -390,7 +400,9 @@
    "type": "site",
    "url": "https://www.upm.edu.ph/",
    "errors": [],
-   "notes": [],
+   "notes": [
+    "site search seems to ignore the query; only matching headlines kept"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -445,18 +457,20 @@
    "type": "site",
    "url": "https://www.slu.edu.ph/",
    "errors": [],
-   "notes": [],
-   "found": 0,
-   "pages": 0,
+   "notes": [
+    "site search seems to ignore the query; only matching headlines kept"
+   ],
+   "found": 1,
+   "pages": 1,
    "ai_read": 0,
-   "ai_cache_hits": 0,
+   "ai_cache_hits": 1,
    "deferred": 0,
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 0
+   "leads": 1
   },
   {
    "id": "hau",
@@ -539,13 +553,8 @@
    "name": "Carlos Hilado Memorial State University",
    "type": "site",
    "url": "https://chmsu.edu.ph/",
-   "errors": [
-    "https://chmsu.edu.ph/: robots.txt could not be read",
-    "https://chmsu.edu.ph/feed/: robots.txt could not be read"
-   ],
-   "notes": [
-    "site search skipped: robots.txt could not be read"
-   ],
+   "errors": [],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -554,7 +563,7 @@
    "feeds": [
     "https://chmsu.edu.ph/feed/"
    ],
-   "ok": false,
+   "ok": true,
    "needs_llm": 0,
    "leads": 0
   },
@@ -639,7 +648,9 @@
    "name": "Ateneo de Zamboanga University",
    "type": "site",
    "url": "https://adzu.edu.ph/",
-   "errors": [],
+   "errors": [
+    "https://adzu.edu.ph/feed/: HTTP 522"
+   ],
    "notes": [],
    "found": 0,
    "pages": 0,
@@ -649,7 +660,7 @@
    "feeds": [
     "https://adzu.edu.ph/feed/"
    ],
-   "ok": true,
+   "ok": false,
    "needs_llm": 0,
    "leads": 0
   },
@@ -680,9 +691,7 @@
    "errors": [
     "https://upmin.edu.ph/feed/: HTTP 403"
    ],
-   "notes": [
-    "site search skipped: HTTP 403"
-   ],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -720,20 +729,18 @@
    "type": "site",
    "url": "https://www.usm.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
-   "found": 1,
-   "pages": 1,
+   "notes": [],
+   "found": 0,
+   "pages": 0,
    "ai_read": 0,
-   "ai_cache_hits": 1,
+   "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://www.usm.edu.ph/feed/"
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 1
+   "leads": 0
   },
   {
    "id": "ndmc",
@@ -760,9 +767,7 @@
    "type": "site",
    "url": "https://www.carsu.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -811,10 +816,10 @@
    "extraction": "manual",
    "source_id": "manual",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 13.7565,
    "lon": 121.0583,
    "precision": "CITY",
@@ -880,7 +885,7 @@
    "last_verified": "2026-11-27T08:24:26Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 16.42929,
    "lon": 120.59504,
    "precision": "EXACT",
@@ -952,7 +957,7 @@
    "last_verified": "2026-11-20T11:33:04Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 14.676,
    "lon": 121.0437,
    "precision": "CITY",
@@ -1125,7 +1130,8 @@
       "pin is inside the province the source names"
      ]
     ]
-   }
+   },
+   "carried_over": true
   },
   {
    "id": "marinduque-innovation-fest-hackathon-2026",
@@ -1158,7 +1164,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 13.4467,
    "lon": 121.8399,
    "precision": "CITY",
@@ -1295,7 +1301,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 8.228,
    "lon": 124.2452,
    "precision": "CITY",
@@ -1363,7 +1369,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 13.9373,
    "lon": 121.617,
    "precision": "CITY",
@@ -1434,7 +1440,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 10.61216,
    "lon": 122.92613,
    "precision": "EXACT",
@@ -1677,7 +1683,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 8.94627,
    "lon": 125.52941,
    "precision": "EXACT",
@@ -1750,7 +1756,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-11-30T08:13:30Z",
+   "last_seen": "2026-11-30T21:26:00Z",
    "lat": 6.9214,
    "lon": 122.079,
    "precision": "CITY",
@@ -1782,6 +1788,137 @@
      [
       15,
       "pin is inside the province the source names"
+     ]
+    ]
+   },
+   "hold_reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "2026 NASA Space Apps Challenge",
+   "organizer": "NASA",
+   "mode": "unspecified",
+   "venue": null,
+   "city": null,
+   "province": null,
+   "country": "Philippines",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-14T00:00:00+08:00",
+   "end": "2026-11-15T00:00:00+08:00",
+   "deadline": "2026-11-14T00:00:00+08:00",
+   "deadline_is_estimate": true,
+   "eligibility": null,
+   "themes": [],
+   "prize": null,
+   "registration_url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
+   "official_url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
+   "registration_closed": true,
+   "category": "hackathon",
+   "results": "Valencia National High School students swept the top spots: Team C-Moon finished first, VNHS STE Team Venturers placed first runner-up, and Ace of Cards placed second runner-up.",
+   "ai_checks": null,
+   "extraction": "llm",
+   "source_id": "mindanao-gold-star",
+   "sources": [
+    {
+     "label": "Mindanao Gold Star Daily",
+     "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon"
+    }
+   ],
+   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
+   "first_seen": "2026-11-17T13:20:49Z",
+   "last_verified": null,
+   "link_failures": null,
+   "link_status": null,
+   "last_seen": "2026-11-30T21:26:00Z",
+   "precision": "NONE",
+   "location_check": "NO_LOCATION",
+   "is_new": false,
+   "phase": "finished",
+   "corroboration": 1,
+   "confidence": {
+    "score": 40,
+    "level": "LOW",
+    "reasons": [
+     [
+      15,
+      "read by AI from the page text, then checked"
+     ],
+     [
+      20,
+      "documented by a published source"
+     ],
+     [
+      5,
+      "results reported"
+     ]
+    ]
+   },
+   "hold_reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
+  },
+  {
+   "name": "HackForGov 5 – Cordillera Regional Competition",
+   "organizer": "Department of Information and Communications Technology (DICT) Cordillera Administrative Region (CAR)",
+   "mode": "onsite",
+   "venue": "Paragon Hotel",
+   "city": "Baguio City",
+   "province": "Cordillera",
+   "country": "Philippines",
+   "lat": null,
+   "lon": null,
+   "start": "2026-08-13T00:00:00+08:00",
+   "end": "2026-08-13T00:00:00+08:00",
+   "deadline": "2026-08-13T00:00:00+08:00",
+   "deadline_is_estimate": true,
+   "eligibility": null,
+   "themes": [
+    "network security",
+    "web security",
+    "cryptography",
+    "incident response",
+    "cyber resilience",
+    "digital defense"
+   ],
+   "prize": null,
+   "registration_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
+   "official_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
+   "registration_closed": true,
+   "category": "ctf",
+   "results": "Team Fable4 from Saint Louis University (SLU) won the championship.",
+   "ai_checks": null,
+   "extraction": "llm",
+   "source_id": "slu",
+   "sources": [
+    {
+     "label": "Saint Louis University (Baguio)",
+     "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/"
+    }
+   ],
+   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
+   "first_seen": "2026-11-04T09:08:49Z",
+   "last_verified": null,
+   "link_failures": null,
+   "link_status": null,
+   "last_seen": "2026-11-30T21:26:00Z",
+   "precision": "NONE",
+   "location_check": "UNRESOLVED",
+   "is_new": false,
+   "phase": "finished",
+   "corroboration": 1,
+   "confidence": {
+    "score": 40,
+    "level": "LOW",
+    "reasons": [
+     [
+      15,
+      "read by AI from the page text, then checked"
+     ],
+     [
+      20,
+      "documented by a published source"
+     ],
+     [
+      5,
+      "results reported"
      ]
     ]
    },
@@ -2034,7 +2171,7 @@
    ],
    "id": "bpi-d-a-t-a-wave-hackathon-summit-2025-41f2e4",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-29T17:46:53Z",
@@ -2104,7 +2241,7 @@
    ],
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-29T17:46:53Z",
@@ -2136,143 +2273,6 @@
     ]
    },
    "hold_reason": "no deadline or event date",
-   "carried_over": true
-  },
-  {
-   "name": "HackForGov 5 – Cordillera Regional Competition",
-   "organizer": "Department of Information and Communications Technology (DICT) Cordillera Administrative Region (CAR)",
-   "mode": "onsite",
-   "venue": "Paragon Hotel",
-   "city": "Baguio City",
-   "province": "Cordillera",
-   "country": "Philippines",
-   "lat": null,
-   "lon": null,
-   "start": "2026-08-13T00:00:00+08:00",
-   "end": "2026-08-13T00:00:00+08:00",
-   "deadline": "2026-08-13T00:00:00+08:00",
-   "deadline_is_estimate": true,
-   "eligibility": null,
-   "themes": [
-    "network security",
-    "web security",
-    "cryptography",
-    "incident response",
-    "cyber resilience",
-    "digital defense"
-   ],
-   "prize": null,
-   "registration_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-   "official_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-   "registration_closed": true,
-   "category": "ctf",
-   "results": "Team Fable4 from Saint Louis University (SLU) won the championship.",
-   "ai_checks": null,
-   "extraction": "llm",
-   "source_id": "slu",
-   "sources": [
-    {
-     "label": "Saint Louis University (Baguio)",
-     "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/"
-    }
-   ],
-   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
-   "first_seen": "2026-11-04T09:08:49Z",
-   "last_verified": null,
-   "link_failures": null,
-   "link_status": null,
-   "last_seen": "2026-11-29T17:46:53Z",
-   "precision": "NONE",
-   "location_check": "UNRESOLVED",
-   "is_new": false,
-   "phase": "finished",
-   "corroboration": 1,
-   "confidence": {
-    "score": 40,
-    "level": "LOW",
-    "reasons": [
-     [
-      15,
-      "read by AI from the page text, then checked"
-     ],
-     [
-      20,
-      "documented by a published source"
-     ],
-     [
-      5,
-      "results reported"
-     ]
-    ]
-   },
-   "hold_reason": "finished more than 62 days ago",
-   "carried_over": true
-  },
-  {
-   "name": "2026 NASA Space Apps Challenge",
-   "organizer": "NASA",
-   "mode": "unspecified",
-   "venue": null,
-   "city": null,
-   "province": null,
-   "country": "Philippines",
-   "lat": null,
-   "lon": null,
-   "start": "2026-11-14T00:00:00+08:00",
-   "end": "2026-11-15T00:00:00+08:00",
-   "deadline": "2026-11-14T00:00:00+08:00",
-   "deadline_is_estimate": true,
-   "eligibility": null,
-   "themes": [
-    "coding",
-    "problem-solving",
-    "space"
-   ],
-   "prize": null,
-   "registration_url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
-   "official_url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
-   "registration_closed": null,
-   "category": "hackathon",
-   "results": "Team C-Moon finished first, VNHS STE Team Venturers took first runner-up, and Ace of Cards placed second runner-up.",
-   "ai_checks": null,
-   "extraction": "llm",
-   "source_id": "mindanao-gold-star",
-   "sources": [
-    {
-     "label": "Mindanao Gold Star Daily",
-     "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon"
-    }
-   ],
-   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
-   "first_seen": "2026-11-17T13:20:49Z",
-   "last_verified": null,
-   "link_failures": null,
-   "link_status": null,
-   "last_seen": "2026-11-29T08:43:03Z",
-   "precision": "NONE",
-   "location_check": "NO_LOCATION",
-   "is_new": false,
-   "phase": "finished",
-   "corroboration": 1,
-   "confidence": {
-    "score": 40,
-    "level": "LOW",
-    "reasons": [
-     [
-      15,
-      "read by AI from the page text, then checked"
-     ],
-     [
-      20,
-      "documented by a published source"
-     ],
-     [
-      5,
-      "results reported"
-     ]
-    ]
-   },
-   "hold_reason": "finished event without a confirmed Philippine venue (NO_LOCATION)",
    "carried_over": true
   },
   {
@@ -2311,7 +2311,7 @@
    ],
    "id": "asean-ai-hackathon-23e39c",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2379,7 +2379,7 @@
    ],
    "id": "can-you-hackit-2026-cebu-95f618",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2445,9 +2445,9 @@
    ],
    "id": "talisik-hackathon-challenge-2026-da879c",
    "first_seen": "2026-11-20T11:33:04Z",
-   "last_verified": "2026-11-30T00:08:45Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
-   "link_status": "inconclusive: site's TLS certificate chain could not be verified by the scanner",
+   "link_status": "HTTP 200",
    "last_seen": "2026-11-27T18:56:19Z",
    "precision": "NONE",
    "location_check": "NO_LOCATION",
@@ -2586,7 +2586,7 @@
    "id": "ph-s-biggest-5g-hackathon-41197d",
    "first_seen": "2026-11-03T00:48:31Z",
    "last_verified": null,
-   "link_failures": 94,
+   "link_failures": 95,
    "link_status": "HTTP 404",
    "last_seen": "2026-11-04T01:19:57Z",
    "precision": "NONE",
@@ -2608,7 +2608,7 @@
      ],
      [
       -10,
-      "official link failed 94 check(s)"
+      "official link failed 95 check(s)"
      ],
      [
       -10,
@@ -2662,7 +2662,7 @@
    ],
    "id": "decode-tomorrow-the-aboitiz-future-challenge-hackathon-b02b49",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",
@@ -2738,7 +2738,7 @@
    ],
    "id": "egovph-hackathon-2026-4fb323",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-11-30T08:13:30Z",
+   "last_verified": "2026-11-30T21:26:00Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",

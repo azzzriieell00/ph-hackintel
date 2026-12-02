@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:52:10Z",
+ "generated_at": "2026-12-02T08:58:54Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -12,6 +12,12 @@
    "id": "cyber-hunt-ctf-league-zamboanga-2026",
    "url": null,
    "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "2026 NASA Space Apps Challenge",
+   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
+   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
+   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
   },
   {
    "name": "TALISIK Hackathon Challenge 2026",
@@ -48,12 +54,6 @@
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "url": "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies",
    "reason": "no deadline or event date"
-  },
-  {
-   "name": "2026 NASA Space Apps Challenge",
-   "id": "2026-nasa-space-apps-challenge-2026-11-eba438",
-   "url": "https://mindanaogoldstardaily.com/valencia-nhs-students-sweep-top-spots-in-nasa-hackathon",
-   "reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
   },
   {
    "name": "HackForGov 5 – Cordillera Regional Competition",

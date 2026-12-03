@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:58:54Z",
+ "generated_at": "2026-12-03T11:31:25Z",
  "generator": "PH HackIntel pipeline 2.0",
  "offline_run": false,
  "llm_enabled": true,
@@ -10,8 +10,8 @@
    {
     "provider": "gemini",
     "model": "models/gemini-3.5-flash-lite",
-    "requests_this_run": 3,
-    "requests_today": 3,
+    "requests_this_run": 2,
+    "requests_today": 2,
     "paused_until": null,
     "skipped": null
    },
@@ -40,8 +40,8 @@
     "skipped": null
    }
   ],
-  "requests_this_run": 3,
-  "requests_today": 3,
+  "requests_this_run": 2,
+  "requests_today": 2,
   "daily_cap": 120,
   "stopped": null
  },
@@ -52,11 +52,11 @@
   "pages_opened": 4,
   "queued_from_earlier": 0,
   "links_considered": 6,
-  "duration_s": 251.5,
+  "duration_s": 253.2,
   "pending_links": 0,
-  "feeds_known": 22,
-  "ai_pages_read": 3,
-  "ai_cache_hits": 1,
+  "feeds_known": 21,
+  "ai_pages_read": 2,
+  "ai_cache_hits": 2,
   "candidates": 10
  },
  "sources": [
@@ -69,8 +69,8 @@
    "notes": [],
    "found": 0,
    "pages": 1,
-   "ai_read": 1,
-   "ai_cache_hits": 0,
+   "ai_read": 0,
+   "ai_cache_hits": 1,
    "deferred": 0,
    "ok": true,
    "needs_llm": 0,
@@ -186,16 +186,14 @@
    "url": "https://tribune.net.ph/",
    "errors": [],
    "notes": [
-    "https://tribune.net.ph/feed/: no feed entries"
+    "no feed found; reading homepage links once a day"
    ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
    "ai_cache_hits": 0,
    "deferred": 0,
-   "feeds": [
-    "https://tribune.net.ph/feed/"
-   ],
+   "feeds": [],
    "ok": true,
    "needs_llm": 0,
    "leads": 0
@@ -209,9 +207,9 @@
    "notes": [
     "no feed found; reading homepage links once a day"
    ],
-   "found": 1,
-   "pages": 1,
-   "ai_read": 1,
+   "found": 0,
+   "pages": 0,
+   "ai_read": 0,
    "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [],
@@ -459,10 +457,12 @@
    "type": "site",
    "url": "https://www.slu.edu.ph/",
    "errors": [],
-   "notes": [],
-   "found": 0,
-   "pages": 0,
-   "ai_read": 0,
+   "notes": [
+    "site search seems to ignore the query; only matching headlines kept"
+   ],
+   "found": 1,
+   "pages": 1,
+   "ai_read": 1,
    "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
@@ -470,7 +470,7 @@
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 0
+   "leads": 1
   },
   {
    "id": "hau",
@@ -814,17 +814,17 @@
    "extraction": "manual",
    "source_id": "manual",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 13.7565,
    "lon": 121.0583,
    "precision": "CITY",
    "location_source": "gazetteer",
    "location_check": "MATCH",
    "is_new": false,
-   "phase": "registration_closed",
+   "phase": "ongoing",
    "corroboration": 1,
    "confidence": {
     "score": 65,
@@ -883,7 +883,7 @@
    "last_verified": "2026-11-27T08:24:26Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 16.42929,
    "lon": 120.59504,
    "precision": "EXACT",
@@ -955,7 +955,7 @@
    "last_verified": "2026-11-20T11:33:04Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 14.676,
    "lon": 121.0437,
    "precision": "CITY",
@@ -1162,7 +1162,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 13.4467,
    "lon": 121.8399,
    "precision": "CITY",
@@ -1299,7 +1299,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 8.228,
    "lon": 124.2452,
    "precision": "CITY",
@@ -1367,7 +1367,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 13.9373,
    "lon": 121.617,
    "precision": "CITY",
@@ -1438,7 +1438,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 10.61216,
    "lon": 122.92613,
    "precision": "EXACT",
@@ -1681,7 +1681,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 8.94627,
    "lon": 125.52941,
    "precision": "EXACT",
@@ -1754,7 +1754,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-02T08:58:54Z",
+   "last_seen": "2026-12-03T11:31:25Z",
    "lat": 6.9214,
    "lon": 122.079,
    "precision": "CITY",
@@ -1786,6 +1786,85 @@
      [
       15,
       "pin is inside the province the source names"
+     ]
+    ]
+   },
+   "hold_reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "HackForGov 5 – Cordillera Regional Competition",
+   "organizer": "Department of Information and Communications Technology (DICT) Cordillera Administrative Region (CAR)",
+   "mode": "onsite",
+   "venue": "Paragon Hotel",
+   "city": "Baguio City",
+   "province": "Benguet",
+   "country": "Philippines",
+   "lat": 16.41237,
+   "lon": 120.59207,
+   "start": "2026-08-13T00:00:00+08:00",
+   "end": "2026-08-13T00:00:00+08:00",
+   "deadline": "2026-08-13T00:00:00+08:00",
+   "deadline_is_estimate": true,
+   "eligibility": null,
+   "themes": [
+    "network security",
+    "web security",
+    "cryptography",
+    "incident response",
+    "Decoding Youth Innovation, Anchoring One Nation’s Digital De"
+   ],
+   "prize": null,
+   "registration_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
+   "official_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
+   "registration_closed": true,
+   "category": "ctf",
+   "results": "Saint Louis University team Fable4 won the championship title, outpacing 12 other teams.",
+   "ai_checks": [
+    "province 'Benguet' dropped: not in the page text"
+   ],
+   "extraction": "llm",
+   "source_id": "slu",
+   "sources": [
+    {
+     "label": "Saint Louis University (Baguio)",
+     "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/"
+    }
+   ],
+   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
+   "first_seen": "2026-11-04T09:08:49Z",
+   "last_verified": null,
+   "link_failures": null,
+   "link_status": null,
+   "last_seen": "2026-12-03T11:31:25Z",
+   "precision": "EXACT",
+   "location_source": "nominatim",
+   "location_check": "PROVINCE_FROM_MAP",
+   "is_new": false,
+   "phase": "finished",
+   "corroboration": 1,
+   "confidence": {
+    "score": 40,
+    "level": "LOW",
+    "reasons": [
+     [
+      15,
+      "read by AI from the page text, then checked"
+     ],
+     [
+      -5,
+      "some AI-read details failed the checks and were dropped"
+     ],
+     [
+      20,
+      "documented by a published source"
+     ],
+     [
+      5,
+      "results reported"
+     ],
+     [
+      5,
+      "venue located exactly"
      ]
     ]
    },
@@ -1854,7 +1933,8 @@
      ]
     ]
    },
-   "hold_reason": "finished event without a confirmed Philippine venue (NO_LOCATION)"
+   "hold_reason": "finished event without a confirmed Philippine venue (NO_LOCATION)",
+   "carried_over": true
   },
   {
    "name": "TALISIK Hackathon Challenge 2026",
@@ -2168,7 +2248,7 @@
    ],
    "id": "bpi-d-a-t-a-wave-hackathon-summit-2025-41f2e4",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-12-01T10:52:10Z",
@@ -2238,7 +2318,7 @@
    ],
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-12-01T10:52:10Z",
@@ -2270,76 +2350,6 @@
     ]
    },
    "hold_reason": "no deadline or event date",
-   "carried_over": true
-  },
-  {
-   "name": "HackForGov 5 – Cordillera Regional Competition",
-   "organizer": "Department of Information and Communications Technology (DICT) Cordillera Administrative Region (CAR)",
-   "mode": "onsite",
-   "venue": "Paragon Hotel",
-   "city": "Baguio City",
-   "province": "Cordillera",
-   "country": "Philippines",
-   "lat": null,
-   "lon": null,
-   "start": "2026-08-13T00:00:00+08:00",
-   "end": "2026-08-13T00:00:00+08:00",
-   "deadline": "2026-08-13T00:00:00+08:00",
-   "deadline_is_estimate": true,
-   "eligibility": null,
-   "themes": [
-    "network security",
-    "web security",
-    "cryptography",
-    "incident response",
-    "cyber resilience",
-    "digital defense"
-   ],
-   "prize": null,
-   "registration_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-   "official_url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/",
-   "registration_closed": true,
-   "category": "ctf",
-   "results": "Team Fable4 from Saint Louis University (SLU) won the championship.",
-   "ai_checks": null,
-   "extraction": "llm",
-   "source_id": "slu",
-   "sources": [
-    {
-     "label": "Saint Louis University (Baguio)",
-     "url": "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/"
-    }
-   ],
-   "id": "hackforgov-5-cordillera-regional-competition-2026-08-a90ed2",
-   "first_seen": "2026-11-04T09:08:49Z",
-   "last_verified": null,
-   "link_failures": null,
-   "link_status": null,
-   "last_seen": "2026-11-30T21:26:00Z",
-   "precision": "NONE",
-   "location_check": "UNRESOLVED",
-   "is_new": false,
-   "phase": "finished",
-   "corroboration": 1,
-   "confidence": {
-    "score": 40,
-    "level": "LOW",
-    "reasons": [
-     [
-      15,
-      "read by AI from the page text, then checked"
-     ],
-     [
-      20,
-      "documented by a published source"
-     ],
-     [
-      5,
-      "results reported"
-     ]
-    ]
-   },
-   "hold_reason": "finished more than 62 days ago",
    "carried_over": true
   },
   {
@@ -2378,7 +2388,7 @@
    ],
    "id": "asean-ai-hackathon-23e39c",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2446,7 +2456,7 @@
    ],
    "id": "can-you-hackit-2026-cebu-95f618",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2588,7 +2598,7 @@
    "id": "ph-s-biggest-5g-hackathon-41197d",
    "first_seen": "2026-11-03T00:48:31Z",
    "last_verified": null,
-   "link_failures": 97,
+   "link_failures": 98,
    "link_status": "HTTP 404",
    "last_seen": "2026-11-04T01:19:57Z",
    "precision": "NONE",
@@ -2610,7 +2620,7 @@
      ],
      [
       -10,
-      "official link failed 97 check(s)"
+      "official link failed 98 check(s)"
      ],
      [
       -10,
@@ -2664,7 +2674,7 @@
    ],
    "id": "decode-tomorrow-the-aboitiz-future-challenge-hackathon-b02b49",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",
@@ -2740,7 +2750,7 @@
    ],
    "id": "egovph-hackathon-2026-4fb323",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-02T08:58:54Z",
+   "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",

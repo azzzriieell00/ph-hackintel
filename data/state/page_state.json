@@ -1,47 +1,47 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-03T11:31:25Z",
-  "techconnect-aideathon-site": "2026-12-03T11:31:25Z",
-  "ctftime-ph": "2026-12-03T11:31:25Z",
-  "inquirer-tech": "2026-12-03T11:31:25Z",
-  "bitpinas": "2026-12-03T11:31:25Z",
-  "bitpinas-hackathon-tag": "2026-12-03T11:31:25Z",
-  "newsbytes": "2026-12-03T11:31:25Z",
-  "tribune": "2026-12-03T11:31:25Z",
-  "mindanao-gold-star": "2026-12-03T11:31:25Z",
-  "sunstar-hackathon-tag": "2026-12-03T11:31:25Z",
-  "cebu-daily-news": "2026-12-03T11:31:25Z",
-  "the-post": "2026-12-03T11:31:25Z",
-  "insiderph": "2026-12-03T11:31:25Z",
-  "pna-home": "2026-12-03T11:31:25Z",
-  "dost-asti": "2026-12-03T11:31:25Z",
-  "devcon": "2026-12-03T11:31:25Z",
-  "circuitrocks-events": "2026-12-03T11:31:25Z",
-  "rtu": "2026-12-03T11:31:25Z",
-  "upm": "2026-12-03T11:31:25Z",
-  "national-u": "2026-12-03T11:31:25Z",
-  "feutech": "2026-12-03T11:31:25Z",
-  "slu": "2026-12-03T11:31:25Z",
-  "hau": "2026-12-03T11:31:25Z",
-  "bicol-u": "2026-12-03T11:31:25Z",
-  "cit-u": "2026-12-03T11:31:25Z",
-  "su": "2026-12-03T11:31:25Z",
-  "chmsu": "2026-12-03T11:31:25Z",
-  "antique-spride": "2026-12-03T11:31:25Z",
-  "gsu-cst": "2026-12-03T11:31:25Z",
-  "uptacloban": "2026-12-03T11:31:25Z",
-  "vsu": "2026-12-03T11:31:25Z",
-  "adzu": "2026-12-03T11:31:25Z",
-  "imcc": "2026-12-03T11:31:25Z",
-  "upmin": "2026-12-03T11:31:25Z",
-  "usep-ic": "2026-12-03T11:31:25Z",
-  "usm": "2026-12-03T11:31:25Z",
-  "ndmc": "2026-12-03T11:31:25Z",
-  "carsu": "2026-12-03T11:31:25Z"
+  "tcon9-site": "2026-12-04T07:53:51Z",
+  "techconnect-aideathon-site": "2026-12-04T07:53:51Z",
+  "ctftime-ph": "2026-12-04T07:53:51Z",
+  "inquirer-tech": "2026-12-04T07:53:51Z",
+  "bitpinas": "2026-12-04T07:53:51Z",
+  "bitpinas-hackathon-tag": "2026-12-04T07:53:51Z",
+  "newsbytes": "2026-12-04T07:53:51Z",
+  "tribune": "2026-12-04T07:53:51Z",
+  "mindanao-gold-star": "2026-12-04T07:53:51Z",
+  "sunstar-hackathon-tag": "2026-12-04T07:53:51Z",
+  "cebu-daily-news": "2026-12-04T07:53:51Z",
+  "the-post": "2026-12-04T07:53:51Z",
+  "insiderph": "2026-12-04T07:53:51Z",
+  "pna-home": "2026-12-04T07:53:51Z",
+  "dost-asti": "2026-12-04T07:53:51Z",
+  "devcon": "2026-12-04T07:53:51Z",
+  "circuitrocks-events": "2026-12-04T07:53:51Z",
+  "rtu": "2026-12-04T07:53:51Z",
+  "upm": "2026-12-04T07:53:51Z",
+  "national-u": "2026-12-04T07:53:51Z",
+  "feutech": "2026-12-04T07:53:51Z",
+  "slu": "2026-12-04T07:53:51Z",
+  "hau": "2026-12-04T07:53:51Z",
+  "bicol-u": "2026-12-04T07:53:51Z",
+  "cit-u": "2026-12-04T07:53:51Z",
+  "su": "2026-12-04T07:53:51Z",
+  "chmsu": "2026-12-04T07:53:51Z",
+  "antique-spride": "2026-12-04T07:53:51Z",
+  "gsu-cst": "2026-12-04T07:53:51Z",
+  "uptacloban": "2026-12-04T07:53:51Z",
+  "vsu": "2026-12-04T07:53:51Z",
+  "adzu": "2026-12-04T07:53:51Z",
+  "imcc": "2026-12-04T07:53:51Z",
+  "upmin": "2026-12-04T07:53:51Z",
+  "usep-ic": "2026-12-04T07:53:51Z",
+  "usm": "2026-12-04T07:53:51Z",
+  "ndmc": "2026-12-04T07:53:51Z",
+  "carsu": "2026-12-04T07:53:51Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-12-03T11:31:25Z"
+   "fetched_at": "2026-12-04T07:53:51Z"
   },
   "newsbytes": {
    "home_at": "2026-12-03T11:31:25Z",
@@ -99,7 +99,7 @@
    "feeds": []
   },
   "circuitrocks-events": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": true,
    "feeds": [
     "https://event.circuit.rocks/feed/"
@@ -107,7 +107,7 @@
    "search_at": "2026-12-03T11:31:25Z"
   },
   "rtu": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": true,
    "feeds": [
     "https://www.rtu.edu.ph/feed/"
@@ -115,7 +115,7 @@
    "search_at": "2026-12-03T11:31:25Z"
   },
   "upm": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": true,
    "feeds": [
     "https://www.upm.edu.ph/feed/"
@@ -123,16 +123,16 @@
    "search_at": "2026-12-03T11:31:25Z"
   },
   "national-u": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "home_error": "https://www.national-u.edu.ph/: HTTP 403"
   },
   "feutech": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": false,
    "feeds": []
   },
   "slu": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": true,
    "feeds": [
     "https://www.slu.edu.ph/feed/"
@@ -140,17 +140,17 @@
    "search_at": "2026-12-03T11:31:25Z"
   },
   "hau": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": false,
    "feeds": []
   },
   "bicol-u": {
-   "home_at": "2026-12-01T10:52:10Z",
+   "home_at": "2026-12-04T07:53:51Z",
    "wordpress": true,
    "feeds": [
     "https://bicol-u.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "cit-u": {
    "home_at": "2026-11-30T08:13:30Z",
@@ -158,7 +158,7 @@
    "feeds": [
     "https://cit.edu/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "su": {
    "home_at": "2026-11-30T08:13:30Z",
@@ -171,7 +171,7 @@
    "feeds": [
     "https://chmsu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z",
+   "search_at": "2026-12-04T07:53:51Z",
    "home_error": "https://chmsu.edu.ph/: robots.txt could not be read"
   },
   "antique-spride": {
@@ -180,7 +180,7 @@
    "feeds": [
     "https://antiquespride.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "gsu-cst": {
    "home_at": "2026-11-30T08:13:30Z",
@@ -188,7 +188,7 @@
    "feeds": [
     "https://cst.gsu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "uptacloban": {
    "home_at": "2026-11-30T08:13:30Z",
@@ -196,7 +196,7 @@
    "feeds": [
     "https://www.uptacloban.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "vsu": {
    "home_at": "2026-11-30T08:13:30Z",
@@ -209,7 +209,7 @@
    "feeds": [
     "https://adzu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "imcc": {
    "home_at": "2026-11-30T00:08:45Z",
@@ -217,7 +217,7 @@
    "feeds": [
     "https://imcc.edu.ph/feed/"
    ],
-   "search_at": "2026-12-01T10:52:10Z"
+   "search_at": "2026-12-04T07:53:51Z"
   },
   "upmin": {
    "home_at": "2026-11-30T00:08:45Z",
@@ -267,8 +267,8 @@
    "events": []
   },
   "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/": {
-   "hash": "7dfc113ea01edb24",
-   "at": "2026-11-27T08:24:26Z",
+   "hash": "f2c8caffdeebe328",
+   "at": "2026-12-04T07:53:51Z",
    "events": [
     {
      "name": "2026 rSCENE 48-hour Hackathon",
@@ -284,7 +284,7 @@
      "end": "2026-10-08T00:00:00+08:00",
      "deadline": "2026-10-06T00:00:00+08:00",
      "deadline_is_estimate": true,
-     "eligibility": "Student teams representing respective municipalities and cities",
+     "eligibility": "Student teams representing municipalities and cities",
      "themes": [
       "water security",
       "smart communities"
@@ -294,7 +294,7 @@
      "official_url": "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/",
      "registration_closed": true,
      "category": "hackathon",
-     "results": "Champions: Honey Joy B. Mora, Desirre Bless I. Barbosa, and Rolf Genree L. Garces (UP Tacloban team representing LGU Tacloban City) with their project PIA WaterBack.",
+     "results": "UP Tacloban (representing LGU Tacloban City) emerged as champions with their project PIA WaterBack.",
      "ai_checks": [
       "province 'Samar' dropped: not in the page text"
      ],
@@ -306,84 +306,6 @@
    "hash": "403bf4ac8137e1a2",
    "at": "2026-12-03T11:31:25Z",
    "events": []
-  },
-  "https://www.sunstar.com.ph/bacolod/business/phs-biggest-5g-hackathon-kicks-off-with-enablement-workshops": {
-   "hash": "bb485814a804cd4d",
-   "at": "2026-11-04T01:19:57Z",
-   "events": [
-    {
-     "name": "Globe 5G Hackathon",
-     "organizer": "Globe Telecom and De La Salle University (DLSU)'s Animo Labs",
-     "mode": "online",
-     "venue": "Globe Prepaid's Virtual Hangouts",
-     "city": null,
-     "province": null,
-     "country": "Philippines",
-     "lat": null,
-     "lon": null,
-     "start": null,
-     "end": null,
-     "deadline": null,
-     "deadline_is_estimate": true,
-     "eligibility": "Students, professors, startups, and tech professionals",
-     "themes": [
-      "5G for society",
-      "5G for industries",
-      "5G for Smart Cities"
-     ],
-     "prize": "Cash pool worth half a million pesos, a chance to turn ideas into a business venture under 917Ventures, and an opportunity to work directly with Globe's 5G Acceleration Lab",
-     "registration_url": "https://globe5ghackathon.com/workshop",
-     "official_url": "https://www.sunstar.com.ph/bacolod/business/phs-biggest-5g-hackathon-kicks-off-with-enablement-workshops",
-     "registration_closed": null,
-     "category": "hackathon",
-     "results": null,
-     "ai_checks": [
-      "start 2021-05-21 dropped: implausible year"
-     ],
-     "extraction": "llm"
-    }
-   ]
-  },
-  "https://www.sunstar.com.ph/manila/business/aboitiz-group-holds-biggest-hackathon": {
-   "hash": "eab5359665b55887",
-   "at": "2026-11-04T01:19:57Z",
-   "events": [
-    {
-     "name": "Decode Tomorrow: The Aboitiz Future Challenge Hackathon",
-     "organizer": "Aboitiz Group of Companies",
-     "mode": "onsite",
-     "venue": "The Mega Tent in Ortigas Center",
-     "city": "Pasig City",
-     "province": "Metro Manila",
-     "country": "Philippines",
-     "lat": null,
-     "lon": null,
-     "start": null,
-     "end": null,
-     "deadline": null,
-     "deadline_is_estimate": true,
-     "eligibility": "Start-up entrepreneurs, freelancers, and 2nd to 4th year college students",
-     "themes": [
-      "Business solutions",
-      "Intelligent applications",
-      "Internet of Things",
-      "Big Data and Predictive Analytics",
-      "Artificial Intelligence",
-      "Robotics and Automation"
-     ],
-     "prize": "P40,000 to P100,000",
-     "registration_url": "https://www.sunstar.com.ph/manila/business/aboitiz-group-holds-biggest-hackathon",
-     "official_url": "https://www.sunstar.com.ph/manila/business/aboitiz-group-holds-biggest-hackathon",
-     "registration_closed": true,
-     "category": "hackathon",
-     "results": null,
-     "ai_checks": [
-      "start 2018-11-10 dropped: implausible year",
-      "end 2018-11-11 dropped: implausible year"
-     ],
-     "extraction": "llm"
-    }
-   ]
   },
   "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
    "hash": "6918bb74dbb7a0f7",
@@ -747,8 +669,8 @@
    ]
   },
   "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/": {
-   "hash": "6a79c43e5093db42",
-   "at": "2026-11-27T08:24:26Z",
+   "hash": "ba6b65cefc9621f7",
+   "at": "2026-12-04T07:53:51Z",
    "events": [
     {
      "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
@@ -776,7 +698,7 @@
      "official_url": "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/",
      "registration_closed": null,
      "category": "hackathon",
-     "results": "Team UPlift of the University of the Philippines Tacloban advanced to the final round.",
+     "results": "Team UPlift advanced to the final round.",
      "ai_checks": [
       "city 'Makati' dropped: not in the page text",
       "province 'Metro Manila' dropped: not in the page text"
@@ -784,6 +706,79 @@
      "extraction": "llm"
     }
    ]
+  },
+  "https://techconnect-zeta.vercel.app/": {
+   "hash": "438899967b33f493",
+   "at": "2026-12-04T07:53:51Z",
+   "events": [
+    {
+     "name": "AIdeathon — AI Hackathon Challenge",
+     "organizer": "Tech Connect",
+     "mode": "unspecified",
+     "venue": null,
+     "city": null,
+     "province": null,
+     "country": "Philippines",
+     "lat": null,
+     "lon": null,
+     "start": null,
+     "end": null,
+     "deadline": null,
+     "deadline_is_estimate": true,
+     "eligibility": null,
+     "themes": [
+      "AI"
+     ],
+     "prize": null,
+     "registration_url": "https://techconnect-zeta.vercel.app/",
+     "official_url": "https://techconnect-zeta.vercel.app/",
+     "registration_closed": null,
+     "category": "hackathon",
+     "results": null,
+     "ai_checks": null,
+     "extraction": "llm"
+    }
+   ]
+  },
+  "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/": {
+   "hash": "63c8801298abfdb8",
+   "at": "2026-12-04T07:53:51Z",
+   "events": [
+    {
+     "name": "Cyber Skills Challenge Iligan 2026",
+     "organizer": null,
+     "mode": "onsite",
+     "venue": "Digital Creatives Hub in Pala-o, Iligan City",
+     "city": "Iligan City",
+     "province": null,
+     "country": "Philippines",
+     "lat": null,
+     "lon": null,
+     "start": "2026-10-17T00:00:00+08:00",
+     "end": "2026-10-17T00:00:00+08:00",
+     "deadline": "2026-10-17T00:00:00+08:00",
+     "deadline_is_estimate": true,
+     "eligibility": "college students from various higher education institutions across Iligan City",
+     "themes": [
+      "cybersecurity"
+     ],
+     "prize": null,
+     "registration_url": "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/",
+     "official_url": "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/",
+     "registration_closed": true,
+     "category": "ctf",
+     "results": "Iligan Medical Center College (IMCC) emerged as Overall Champion. In the Cybersecurity Quiz Bowl, PowerPuffBoys (IMCC) won 1st Place and PowerPuffGirls (IMCC) placed 4th. In the Capture the Flag Competition, PowerPuffBoys (IMCC) won 2nd Place.",
+     "ai_checks": [
+      "province 'Lanao del Norte' dropped: not in the page text"
+     ],
+     "extraction": "llm"
+    }
+   ]
+  },
+  "https://bicol-u.edu.ph/daraga-lgu-seals-2-moas-with-bu-to-drive-ict-startup-ecosystem-in-albay/": {
+   "hash": "8278e2643ff505e1",
+   "at": "2026-12-04T07:53:51Z",
+   "events": []
   }
  },
  "https://cit.edu/2026/08/21/asean-ai-hackathon-champion-cit-u/": {
@@ -791,7 +786,7 @@
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 1
  },
  "https://su.edu.ph/news/su-places-third-in-hackforgov-5-nir-regional-competition/": {
@@ -859,7 +854,7 @@
   "found": 1
  },
  "https://bicol-u.edu.ph/daraga-lgu-seals-2-moas-with-bu-to-drive-ict-startup-ecosystem-in-albay/": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 0
  },
  "https://newsbytes.ph/2026/08/11/interoprability-to-take-center-stage-at-digicon-2026/?utm_source=rss&utm_medium=rss&utm_campaign=interoprability-to-take-center-stage-at-digicon-2026": {
@@ -867,7 +862,7 @@
   "found": 0
  },
  "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-holds-chancellorship-turnover-ceremony/": {
@@ -985,19 +980,19 @@
   }
  },
  "https://www.feutech.edu.ph/content/features/feu-tech-crowned-champion-at-national-cybersecurity-ctf-tournament": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 2
  },
  "https://www.feutech.edu.ph/content/features/feu-tech-students-are-champions-of-digitalization-at-bpi-data-wave-2025": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/5-study-hacks-perfect-for-college-students": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 0
  },
  "https://mindanaogoldstardaily.com/msu-gensans-pwngenius-wins-region-xii-hackforgov-2026-grand-championship": {
@@ -1021,7 +1016,7 @@
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/": {
-  "checked": "2026-12-01T10:52:10Z",
+  "checked": "2026-12-04T07:53:51Z",
   "found": 1
  }
 }

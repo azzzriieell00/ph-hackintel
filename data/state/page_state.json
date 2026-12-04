@@ -1,47 +1,47 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-04T16:57:51Z",
-  "techconnect-aideathon-site": "2026-12-04T16:57:51Z",
-  "ctftime-ph": "2026-12-04T16:57:51Z",
-  "inquirer-tech": "2026-12-04T16:57:51Z",
-  "bitpinas": "2026-12-04T16:57:51Z",
-  "bitpinas-hackathon-tag": "2026-12-04T16:57:51Z",
-  "newsbytes": "2026-12-04T16:57:51Z",
-  "tribune": "2026-12-04T16:57:51Z",
-  "mindanao-gold-star": "2026-12-04T16:57:51Z",
-  "sunstar-hackathon-tag": "2026-12-04T16:57:51Z",
-  "cebu-daily-news": "2026-12-04T16:57:51Z",
-  "the-post": "2026-12-04T16:57:51Z",
-  "insiderph": "2026-12-04T16:57:51Z",
-  "pna-home": "2026-12-04T16:57:51Z",
-  "dost-asti": "2026-12-04T16:57:51Z",
-  "devcon": "2026-12-04T16:57:51Z",
-  "circuitrocks-events": "2026-12-04T16:57:51Z",
-  "rtu": "2026-12-04T16:57:51Z",
-  "upm": "2026-12-04T16:57:51Z",
-  "national-u": "2026-12-04T16:57:51Z",
-  "feutech": "2026-12-04T16:57:51Z",
-  "slu": "2026-12-04T16:57:51Z",
-  "hau": "2026-12-04T16:57:51Z",
-  "bicol-u": "2026-12-04T16:57:51Z",
-  "cit-u": "2026-12-04T16:57:51Z",
-  "su": "2026-12-04T16:57:51Z",
-  "chmsu": "2026-12-04T16:57:51Z",
-  "antique-spride": "2026-12-04T16:57:51Z",
-  "gsu-cst": "2026-12-04T16:57:51Z",
-  "uptacloban": "2026-12-04T16:57:51Z",
-  "vsu": "2026-12-04T16:57:51Z",
-  "adzu": "2026-12-04T16:57:51Z",
-  "imcc": "2026-12-04T16:57:51Z",
-  "upmin": "2026-12-04T16:57:51Z",
-  "usep-ic": "2026-12-04T16:57:51Z",
-  "usm": "2026-12-04T16:57:51Z",
-  "ndmc": "2026-12-04T16:57:51Z",
-  "carsu": "2026-12-04T16:57:51Z"
+  "tcon9-site": "2026-12-04T23:53:50Z",
+  "techconnect-aideathon-site": "2026-12-04T23:53:50Z",
+  "ctftime-ph": "2026-12-04T23:53:50Z",
+  "inquirer-tech": "2026-12-04T23:53:50Z",
+  "bitpinas": "2026-12-04T23:53:50Z",
+  "bitpinas-hackathon-tag": "2026-12-04T23:53:50Z",
+  "newsbytes": "2026-12-04T23:53:50Z",
+  "tribune": "2026-12-04T23:53:50Z",
+  "mindanao-gold-star": "2026-12-04T23:53:50Z",
+  "sunstar-hackathon-tag": "2026-12-04T23:53:50Z",
+  "cebu-daily-news": "2026-12-04T23:53:50Z",
+  "the-post": "2026-12-04T23:53:50Z",
+  "insiderph": "2026-12-04T23:53:50Z",
+  "pna-home": "2026-12-04T23:53:50Z",
+  "dost-asti": "2026-12-04T23:53:50Z",
+  "devcon": "2026-12-04T23:53:50Z",
+  "circuitrocks-events": "2026-12-04T23:53:50Z",
+  "rtu": "2026-12-04T23:53:50Z",
+  "upm": "2026-12-04T23:53:50Z",
+  "national-u": "2026-12-04T23:53:50Z",
+  "feutech": "2026-12-04T23:53:50Z",
+  "slu": "2026-12-04T23:53:50Z",
+  "hau": "2026-12-04T23:53:50Z",
+  "bicol-u": "2026-12-04T23:53:50Z",
+  "cit-u": "2026-12-04T23:53:50Z",
+  "su": "2026-12-04T23:53:50Z",
+  "chmsu": "2026-12-04T23:53:50Z",
+  "antique-spride": "2026-12-04T23:53:50Z",
+  "gsu-cst": "2026-12-04T23:53:50Z",
+  "uptacloban": "2026-12-04T23:53:50Z",
+  "vsu": "2026-12-04T23:53:50Z",
+  "adzu": "2026-12-04T23:53:50Z",
+  "imcc": "2026-12-04T23:53:50Z",
+  "upmin": "2026-12-04T23:53:50Z",
+  "usep-ic": "2026-12-04T23:53:50Z",
+  "usm": "2026-12-04T23:53:50Z",
+  "ndmc": "2026-12-04T23:53:50Z",
+  "carsu": "2026-12-04T23:53:50Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-12-04T07:53:51Z"
+   "fetched_at": "2026-12-04T23:53:50Z"
   },
   "newsbytes": {
    "home_at": "2026-12-04T16:57:51Z",
@@ -139,7 +139,7 @@
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-03T11:31:25Z"
+   "search_at": "2026-12-04T23:53:50Z"
   },
   "hau": {
    "home_at": "2026-12-04T07:53:51Z",
@@ -155,7 +155,7 @@
    "search_at": "2026-12-04T07:53:51Z"
   },
   "cit-u": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://cit.edu/feed/"
@@ -163,12 +163,12 @@
    "search_at": "2026-12-04T07:53:51Z"
   },
   "su": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": false,
    "feeds": []
   },
   "chmsu": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://chmsu.edu.ph/feed/"
@@ -177,7 +177,7 @@
    "home_error": "https://chmsu.edu.ph/: robots.txt could not be read"
   },
   "antique-spride": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://antiquespride.edu.ph/feed/"
@@ -185,7 +185,7 @@
    "search_at": "2026-12-04T07:53:51Z"
   },
   "gsu-cst": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://cst.gsu.edu.ph/feed/"
@@ -193,7 +193,7 @@
    "search_at": "2026-12-04T07:53:51Z"
   },
   "uptacloban": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://www.uptacloban.edu.ph/feed/"
@@ -201,12 +201,12 @@
    "search_at": "2026-12-04T07:53:51Z"
   },
   "vsu": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": false,
    "feeds": []
   },
   "adzu": {
-   "home_at": "2026-11-30T08:13:30Z",
+   "home_at": "2026-12-04T23:53:50Z",
    "wordpress": true,
    "feeds": [
     "https://adzu.edu.ph/feed/"
@@ -227,7 +227,7 @@
    "feeds": [
     "https://upmin.edu.ph/feed/"
    ],
-   "search_at": "2026-11-30T08:13:30Z"
+   "search_at": "2026-12-04T23:53:50Z"
   },
   "usep-ic": {
    "home_at": "2026-11-30T00:08:45Z",
@@ -235,7 +235,7 @@
    "feeds": [
     "https://usep.edu.ph/ic/feed/"
    ],
-   "search_at": "2026-11-30T08:13:30Z"
+   "search_at": "2026-12-04T23:53:50Z"
   },
   "usm": {
    "home_at": "2026-11-30T00:08:45Z",
@@ -243,7 +243,7 @@
    "feeds": [
     "https://www.usm.edu.ph/feed/"
    ],
-   "search_at": "2026-11-30T08:13:30Z"
+   "search_at": "2026-12-04T23:53:50Z"
   },
   "ndmc": {
    "home_at": "2026-11-30T00:08:45Z",
@@ -258,7 +258,7 @@
    "feeds": [
     "https://www.carsu.edu.ph/feed/"
    ],
-   "search_at": "2026-11-30T08:13:30Z"
+   "search_at": "2026-12-04T23:53:50Z"
   }
  },
  "_queue": {},
@@ -949,7 +949,7 @@
   "found": 0
  },
  "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
-  "checked": "2026-12-03T11:31:25Z",
+  "checked": "2026-12-04T23:53:50Z",
   "found": 1
  },
  "https://www.slu.edu.ph/2026/10/16/slu-students-win-all-categories-of-dost-cordi-inspire-regional-innovation-challenge/": {
@@ -1043,7 +1043,7 @@
   "found": 1
  },
  "https://www.usm.edu.ph/usm-students-win-championship-first-runner-up-in-hackforgov-5-2026-batch-2/": {
-  "checked": "2026-11-30T08:13:30Z",
+  "checked": "2026-12-04T23:53:50Z",
   "found": 1
  },
  "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/": {

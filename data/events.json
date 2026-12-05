@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:53:50Z",
+ "generated_at": "2026-12-05T07:40:34Z",
  "generator": "PH HackIntel pipeline 2.0",
  "offline_run": false,
  "llm_enabled": true,
@@ -49,15 +49,15 @@
   "sources_total": 38,
   "sources_scanned": 38,
   "sources_skipped": 0,
-  "pages_opened": 2,
+  "pages_opened": 0,
   "queued_from_earlier": 0,
-  "links_considered": 6,
-  "duration_s": 244.2,
+  "links_considered": 4,
+  "duration_s": 123.6,
   "pending_links": 0,
   "feeds_known": 22,
   "ai_pages_read": 0,
-  "ai_cache_hits": 4,
-  "candidates": 12
+  "ai_cache_hits": 2,
+  "candidates": 10
  },
  "sources": [
   {
@@ -99,7 +99,7 @@
    "url": "https://ctftime.org/api/v1/events/",
    "errors": [],
    "notes": [
-    "79 CTFs listed in the window, 0 onsite in the Philippines"
+    "not due yet; events from the last read are carried over"
    ],
    "found": 0,
    "pages": 0,
@@ -447,20 +447,18 @@
    "type": "site",
    "url": "https://www.slu.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
-   "found": 1,
-   "pages": 1,
+   "notes": [],
+   "found": 0,
+   "pages": 0,
    "ai_read": 0,
-   "ai_cache_hits": 1,
+   "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 1
+   "leads": 0
   },
   {
    "id": "hau",
@@ -544,7 +542,6 @@
    "type": "site",
    "url": "https://chmsu.edu.ph/",
    "errors": [
-    "https://chmsu.edu.ph/: robots.txt could not be read",
     "https://chmsu.edu.ph/feed/: robots.txt could not be read"
    ],
    "notes": [],
@@ -698,7 +695,10 @@
    "name": "USeP Institute of Computing",
    "type": "site",
    "url": "https://usep.edu.ph/ic/",
-   "errors": [],
+   "errors": [
+    "https://usep.edu.ph/ic/: HTTP 500",
+    "https://usep.edu.ph/ic/feed/: HTTP 500"
+   ],
    "notes": [],
    "found": 0,
    "pages": 0,
@@ -708,7 +708,7 @@
    "feeds": [
     "https://usep.edu.ph/ic/feed/"
    ],
-   "ok": true,
+   "ok": false,
    "needs_llm": 0,
    "leads": 0
   },
@@ -717,21 +717,22 @@
    "name": "University of Southern Mindanao",
    "type": "site",
    "url": "https://www.usm.edu.ph/",
-   "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
+   "errors": [
+    "https://www.usm.edu.ph/: robots.txt could not be read",
+    "https://www.usm.edu.ph/feed/: robots.txt could not be read"
    ],
-   "found": 1,
-   "pages": 1,
+   "notes": [],
+   "found": 0,
+   "pages": 0,
    "ai_read": 0,
-   "ai_cache_hits": 1,
+   "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://www.usm.edu.ph/feed/"
    ],
-   "ok": true,
+   "ok": false,
    "needs_llm": 0,
-   "leads": 1
+   "leads": 0
   },
   {
    "id": "ndmc",
@@ -758,9 +759,7 @@
    "type": "site",
    "url": "https://www.carsu.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -812,7 +811,7 @@
    "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 13.7565,
    "lon": 121.0583,
    "precision": "CITY",
@@ -882,7 +881,7 @@
    "last_verified": "2026-11-27T08:24:26Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 16.42929,
    "lon": 120.59504,
    "precision": "EXACT",
@@ -954,7 +953,7 @@
    "last_verified": "2026-11-20T11:33:04Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 14.676,
    "lon": 121.0437,
    "precision": "CITY",
@@ -1127,7 +1126,8 @@
       "pin is inside the province the source names"
      ]
     ]
-   }
+   },
+   "carried_over": true
   },
   {
    "id": "marinduque-innovation-fest-hackathon-2026",
@@ -1160,7 +1160,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 13.4467,
    "lon": 121.8399,
    "precision": "CITY",
@@ -1297,7 +1297,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 8.228,
    "lon": 124.2452,
    "precision": "CITY",
@@ -1365,7 +1365,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 13.9373,
    "lon": 121.617,
    "precision": "CITY",
@@ -1436,7 +1436,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 10.61216,
    "lon": 122.92613,
    "precision": "EXACT",
@@ -1679,7 +1679,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 8.94627,
    "lon": 125.52941,
    "precision": "EXACT",
@@ -1752,7 +1752,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-04T23:53:50Z",
+   "last_seen": "2026-12-05T07:40:34Z",
    "lat": 6.9214,
    "lon": 122.079,
    "precision": "CITY",
@@ -1866,7 +1866,8 @@
      ]
     ]
    },
-   "hold_reason": "finished more than 62 days ago"
+   "hold_reason": "finished more than 62 days ago",
+   "carried_over": true
   },
   {
    "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
@@ -2115,7 +2116,7 @@
    ],
    "id": "bpi-d-a-t-a-wave-hackathon-summit-2025-41f2e4",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-12-04T07:53:51Z",
@@ -2185,7 +2186,7 @@
    ],
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-12-04T07:53:51Z",
@@ -2386,7 +2387,7 @@
    ],
    "id": "asean-ai-hackathon-23e39c",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2454,7 +2455,7 @@
    ],
    "id": "can-you-hackit-2026-cebu-95f618",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2596,7 +2597,7 @@
    "id": "ph-s-biggest-5g-hackathon-41197d",
    "first_seen": "2026-11-03T00:48:31Z",
    "last_verified": null,
-   "link_failures": 101,
+   "link_failures": 102,
    "link_status": "HTTP 404",
    "last_seen": "2026-11-04T01:19:57Z",
    "precision": "NONE",
@@ -2618,7 +2619,7 @@
      ],
      [
       -10,
-      "official link failed 101 check(s)"
+      "official link failed 102 check(s)"
      ],
      [
       -10,
@@ -2672,7 +2673,7 @@
    ],
    "id": "decode-tomorrow-the-aboitiz-future-challenge-hackathon-b02b49",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",
@@ -2748,7 +2749,7 @@
    ],
    "id": "egovph-hackathon-2026-4fb323",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-04T23:53:50Z",
+   "last_verified": "2026-12-05T07:40:34Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",

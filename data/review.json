@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:51:12Z",
+ "generated_at": "2026-12-07T03:27:11Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -12,18 +12,6 @@
    "id": "cyber-hunt-ctf-league-zamboanga-2026",
    "url": null,
    "reason": "finished more than 62 days ago"
-  },
-  {
-   "name": "TALISIK Hackathon Challenge 2026",
-   "id": "talisik-hackathon-challenge-2026-da879c",
-   "url": "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/",
-   "reason": "no deadline or event date"
-  },
-  {
-   "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
-   "id": "2026-data-ai-policy-apac-hackathon-financial-health-frontier-2026-11-4bab58",
-   "url": "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/",
-   "reason": "finished event without a confirmed Philippine venue (UNRESOLVED)"
   },
   {
    "name": "Cybersecurity Capture the Flag (CTF) University Tournament",
@@ -48,6 +36,18 @@
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "url": "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies",
    "reason": "no deadline or event date"
+  },
+  {
+   "name": "TALISIK Hackathon Challenge 2026",
+   "id": "talisik-hackathon-challenge-2026-da879c",
+   "url": "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/",
+   "reason": "no deadline or event date"
+  },
+  {
+   "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
+   "id": "2026-data-ai-policy-apac-hackathon-financial-health-frontier-2026-11-4bab58",
+   "url": "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/",
+   "reason": "finished event without a confirmed Philippine venue (UNRESOLVED)"
   },
   {
    "name": "HackForGov 5 – Cordillera Regional Competition",

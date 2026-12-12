@@ -1,100 +1,100 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-11T14:59:36Z",
-  "techconnect-aideathon-site": "2026-12-11T14:59:36Z",
-  "ctftime-ph": "2026-12-11T14:59:36Z",
-  "inquirer-tech": "2026-12-11T14:59:36Z",
-  "bitpinas": "2026-12-11T14:59:36Z",
-  "bitpinas-hackathon-tag": "2026-12-11T14:59:36Z",
-  "newsbytes": "2026-12-11T14:59:36Z",
-  "tribune": "2026-12-11T14:59:36Z",
-  "mindanao-gold-star": "2026-12-11T14:59:36Z",
-  "sunstar-hackathon-tag": "2026-12-11T14:59:36Z",
-  "cebu-daily-news": "2026-12-11T14:59:36Z",
-  "the-post": "2026-12-11T14:59:36Z",
-  "insiderph": "2026-12-11T14:59:36Z",
-  "pna-home": "2026-12-11T14:59:36Z",
-  "dost-asti": "2026-12-11T14:59:36Z",
-  "devcon": "2026-12-11T14:59:36Z",
-  "circuitrocks-events": "2026-12-11T14:59:36Z",
-  "rtu": "2026-12-11T14:59:36Z",
-  "upm": "2026-12-11T14:59:36Z",
-  "national-u": "2026-12-11T14:59:36Z",
-  "feutech": "2026-12-11T14:59:36Z",
-  "slu": "2026-12-11T14:59:36Z",
-  "hau": "2026-12-11T14:59:36Z",
-  "bicol-u": "2026-12-11T14:59:36Z",
-  "cit-u": "2026-12-11T14:59:36Z",
-  "su": "2026-12-11T14:59:36Z",
-  "chmsu": "2026-12-11T14:59:36Z",
-  "antique-spride": "2026-12-11T14:59:36Z",
-  "gsu-cst": "2026-12-11T14:59:36Z",
-  "uptacloban": "2026-12-11T14:59:36Z",
-  "vsu": "2026-12-11T14:59:36Z",
-  "adzu": "2026-12-11T14:59:36Z",
-  "imcc": "2026-12-11T14:59:36Z",
-  "upmin": "2026-12-11T14:59:36Z",
-  "usep-ic": "2026-12-11T14:59:36Z",
-  "usm": "2026-12-11T14:59:36Z",
-  "ndmc": "2026-12-11T14:59:36Z",
-  "carsu": "2026-12-11T14:59:36Z"
+  "tcon9-site": "2026-12-12T07:41:30Z",
+  "techconnect-aideathon-site": "2026-12-12T07:41:30Z",
+  "ctftime-ph": "2026-12-12T07:41:30Z",
+  "inquirer-tech": "2026-12-12T07:41:30Z",
+  "bitpinas": "2026-12-12T07:41:30Z",
+  "bitpinas-hackathon-tag": "2026-12-12T07:41:30Z",
+  "newsbytes": "2026-12-12T07:41:30Z",
+  "tribune": "2026-12-12T07:41:30Z",
+  "mindanao-gold-star": "2026-12-12T07:41:30Z",
+  "sunstar-hackathon-tag": "2026-12-12T07:41:30Z",
+  "cebu-daily-news": "2026-12-12T07:41:30Z",
+  "the-post": "2026-12-12T07:41:30Z",
+  "insiderph": "2026-12-12T07:41:30Z",
+  "pna-home": "2026-12-12T07:41:30Z",
+  "dost-asti": "2026-12-12T07:41:30Z",
+  "devcon": "2026-12-12T07:41:30Z",
+  "circuitrocks-events": "2026-12-12T07:41:30Z",
+  "rtu": "2026-12-12T07:41:30Z",
+  "upm": "2026-12-12T07:41:30Z",
+  "national-u": "2026-12-12T07:41:30Z",
+  "feutech": "2026-12-12T07:41:30Z",
+  "slu": "2026-12-12T07:41:30Z",
+  "hau": "2026-12-12T07:41:30Z",
+  "bicol-u": "2026-12-12T07:41:30Z",
+  "cit-u": "2026-12-12T07:41:30Z",
+  "su": "2026-12-12T07:41:30Z",
+  "chmsu": "2026-12-12T07:41:30Z",
+  "antique-spride": "2026-12-12T07:41:30Z",
+  "gsu-cst": "2026-12-12T07:41:30Z",
+  "uptacloban": "2026-12-12T07:41:30Z",
+  "vsu": "2026-12-12T07:41:30Z",
+  "adzu": "2026-12-12T07:41:30Z",
+  "imcc": "2026-12-12T07:41:30Z",
+  "upmin": "2026-12-12T07:41:30Z",
+  "usep-ic": "2026-12-12T07:41:30Z",
+  "usm": "2026-12-12T07:41:30Z",
+  "ndmc": "2026-12-12T07:41:30Z",
+  "carsu": "2026-12-12T07:41:30Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-12-11T14:59:36Z"
+   "fetched_at": "2026-12-12T07:41:30Z"
   },
   "newsbytes": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": true,
    "feeds": [
     "https://newsbytes.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "tribune": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": false,
    "feeds": [],
    "search_at": "2026-12-04T16:57:51Z"
   },
   "mindanao-gold-star": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": false,
    "feeds": []
   },
   "cebu-daily-news": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": true,
    "feeds": [
     "https://cebudailynews.inquirer.net/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z",
+   "search_at": "2026-12-12T07:41:30Z",
    "home_error": "https://cebudailynews.inquirer.net/: HTTP 403"
   },
   "the-post": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": true,
    "feeds": [
     "https://thepost.net.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "insiderph": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": false,
    "feeds": []
   },
   "dost-asti": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": true,
    "feeds": [
     "https://asti.dost.gov.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z",
+   "search_at": "2026-12-12T07:41:30Z",
    "home_error": "https://asti.dost.gov.ph/: robots.txt could not be read"
   },
   "devcon": {
-   "home_at": "2026-12-11T00:06:32Z",
+   "home_at": "2026-12-12T07:41:30Z",
    "wordpress": false,
    "feeds": []
   },
@@ -104,7 +104,7 @@
    "feeds": [
     "https://event.circuit.rocks/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "rtu": {
    "home_at": "2026-12-11T14:59:36Z",
@@ -112,7 +112,7 @@
    "feeds": [
     "https://www.rtu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "upm": {
    "home_at": "2026-12-11T14:59:36Z",
@@ -120,7 +120,7 @@
    "feeds": [
     "https://www.upm.edu.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "national-u": {
    "home_at": "2026-12-11T14:59:36Z",
@@ -150,7 +150,7 @@
    "feeds": [
     "https://bicol-u.edu.ph/feed/"
    ],
-   "search_at": "2026-12-11T00:06:32Z"
+   "search_at": "2026-12-12T07:41:30Z"
   },
   "cit-u": {
    "home_at": "2026-12-09T02:35:19Z",
@@ -302,8 +302,8 @@
    ]
   },
   "https://newsbytes.ph/2026/10/28/ph-cybersecurity-team-tops-2026-cyber-sea-game/?utm_source=rss&utm_medium=rss&utm_campaign=ph-cybersecurity-team-tops-2026-cyber-sea-game": {
-   "hash": "a76a8bfbbe8ca58a",
-   "at": "2026-12-11T00:06:32Z",
+   "hash": "8df2ab4e8c298af5",
+   "at": "2026-12-12T07:41:30Z",
    "events": []
   },
   "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
@@ -616,7 +616,7 @@
   "found": 1
  },
  "https://newsbytes.ph/2026/10/28/ph-cybersecurity-team-tops-2026-cyber-sea-game/?utm_source=rss&utm_medium=rss&utm_campaign=ph-cybersecurity-team-tops-2026-cyber-sea-game": {
-  "checked": "2026-12-11T00:06:32Z",
+  "checked": "2026-12-12T07:41:30Z",
   "found": 0
  },
  "https://cebudailynews.inquirer.net/781697/p15-m-mega-lotto-jackpot-of-nov-2-draw-won-by-lone-bettor": {
@@ -660,11 +660,11 @@
   "found": 0
  },
  "https://www.sunstar.com.ph/bacolod/business/phs-biggest-5g-hackathon-kicks-off-with-enablement-workshops": {
-  "checked": "2026-12-11T00:06:32Z",
+  "checked": "2026-12-12T07:41:30Z",
   "found": 0
  },
  "https://www.sunstar.com.ph/manila/business/aboitiz-group-holds-biggest-hackathon": {
-  "checked": "2026-12-11T00:06:32Z",
+  "checked": "2026-12-12T07:41:30Z",
   "found": 0
  },
  "https://www.rtu.edu.ph/rtu-ics-students-among-top-10-finalists-in-egovph-hackathon-2026/": {
@@ -833,7 +833,7 @@
   "found": 1
  },
  "https://event.circuit.rocks/event/haven-metro-manila-2026-hack-club-game-jam/": {
-  "checked": "2026-12-11T00:06:32Z",
+  "checked": "2026-12-12T07:41:30Z",
   "found": 1
  }
 }

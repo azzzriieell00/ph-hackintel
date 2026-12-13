@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:41:30Z",
+ "generated_at": "2026-12-13T00:04:42Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -38,22 +38,28 @@
    "reason": "finished more than 62 days ago"
   },
   {
-   "name": "AI Hackathon",
-   "id": "ai-hackathon-2025-10-7e166d",
-   "url": "https://www.feutech.edu.ph/content/features/feu-tech-crowned-champion-at-national-cybersecurity-ctf-tournament",
-   "reason": "finished more than 62 days ago"
-  },
-  {
    "name": "BPI D.A.T.A. Wave Hackathon & Summit 2025",
    "id": "bpi-d-a-t-a-wave-hackathon-summit-2025-41f2e4",
    "url": "https://www.feutech.edu.ph/content/features/feu-tech-students-are-champions-of-digitalization-at-bpi-data-wave-2025",
    "reason": "no deadline or event date"
   },
   {
-   "name": "Usher Technologies' 1st Hackathon Competition",
+   "name": "1st Hackathon Competition of Usher Technologies",
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "url": "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies",
    "reason": "no deadline or event date"
+  },
+  {
+   "name": "HackForGov5 Negros Island Region Regionals",
+   "id": "hackforgov5-negros-island-region-regionals-2026-10-92eeea",
+   "url": "https://chmsu.edu.ph/chmsu-team-bags-3rd-runner-up-in-dict-hackforgov5-regionals-student-qualifies-for-nationals/",
+   "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "AI Hackathon",
+   "id": "ai-hackathon-2025-10-7e166d",
+   "url": "https://www.feutech.edu.ph/content/features/feu-tech-crowned-champion-at-national-cybersecurity-ctf-tournament",
+   "reason": "finished more than 62 days ago"
   },
   {
    "name": "HackForGov 5 – Cordillera Regional Competition",

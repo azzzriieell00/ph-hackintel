@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:24:21Z",
+ "generated_at": "2026-12-14T05:02:15Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -10,6 +10,12 @@
   {
    "name": "Provincial Cyber Hunt CTF League 2026, Zamboanga City leg",
    "id": "cyber-hunt-ctf-league-zamboanga-2026",
+   "url": null,
+   "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "HackForGov 2026 Negros Island Region CTF Regional Competition",
+   "id": "hackforgov-2026-nir-ctf",
    "url": null,
    "reason": "finished more than 62 days ago"
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:02:15Z",
+ "generated_at": "2026-12-14T22:32:22Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -16,6 +16,12 @@
   {
    "name": "HackForGov 2026 Negros Island Region CTF Regional Competition",
    "id": "hackforgov-2026-nir-ctf",
+   "url": null,
+   "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "Hack4A Progress 2026 (DOST CALABARZON Hackathon)",
+   "id": "hack4aprogress-2026-calabarzon",
    "url": null,
    "reason": "finished more than 62 days ago"
   },

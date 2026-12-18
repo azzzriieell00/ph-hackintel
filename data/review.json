@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:23:39Z",
+ "generated_at": "2026-12-18T17:42:42Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -22,6 +22,12 @@
   {
    "name": "Hack4A Progress 2026 (DOST CALABARZON Hackathon)",
    "id": "hack4aprogress-2026-calabarzon",
+   "url": null,
+   "reason": "finished more than 62 days ago"
+  },
+  {
+   "name": "Cyber Skills Challenge Iligan 2026",
+   "id": "cyber-skills-challenge-iligan-2026",
    "url": null,
    "reason": "finished more than 62 days ago"
   },

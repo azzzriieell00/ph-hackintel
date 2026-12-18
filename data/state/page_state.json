@@ -1,43 +1,43 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-18T17:42:42Z",
-  "techconnect-aideathon-site": "2026-12-18T17:42:42Z",
-  "ctftime-ph": "2026-12-18T17:42:42Z",
-  "inquirer-tech": "2026-12-18T17:42:42Z",
-  "bitpinas": "2026-12-18T17:42:42Z",
-  "bitpinas-hackathon-tag": "2026-12-18T17:42:42Z",
-  "newsbytes": "2026-12-18T17:42:42Z",
-  "tribune": "2026-12-18T17:42:42Z",
-  "mindanao-gold-star": "2026-12-18T17:42:42Z",
-  "sunstar-hackathon-tag": "2026-12-18T17:42:42Z",
-  "cebu-daily-news": "2026-12-18T17:42:42Z",
-  "the-post": "2026-12-18T17:42:42Z",
-  "insiderph": "2026-12-18T17:42:42Z",
-  "pna-home": "2026-12-18T17:42:42Z",
-  "dost-asti": "2026-12-18T17:42:42Z",
-  "devcon": "2026-12-18T17:42:42Z",
-  "circuitrocks-events": "2026-12-18T17:42:42Z",
-  "rtu": "2026-12-18T17:42:42Z",
-  "upm": "2026-12-18T17:42:42Z",
-  "national-u": "2026-12-18T17:42:42Z",
-  "feutech": "2026-12-18T17:42:42Z",
-  "slu": "2026-12-18T17:42:42Z",
-  "hau": "2026-12-18T17:42:42Z",
-  "bicol-u": "2026-12-18T17:42:42Z",
-  "cit-u": "2026-12-18T17:42:42Z",
-  "su": "2026-12-18T17:42:42Z",
-  "chmsu": "2026-12-18T17:42:42Z",
-  "antique-spride": "2026-12-18T17:42:42Z",
-  "gsu-cst": "2026-12-18T17:42:42Z",
-  "uptacloban": "2026-12-18T17:42:42Z",
-  "vsu": "2026-12-18T17:42:42Z",
-  "adzu": "2026-12-18T17:42:42Z",
-  "imcc": "2026-12-18T17:42:42Z",
-  "upmin": "2026-12-18T17:42:42Z",
-  "usep-ic": "2026-12-18T17:42:42Z",
-  "usm": "2026-12-18T17:42:42Z",
-  "ndmc": "2026-12-18T17:42:42Z",
-  "carsu": "2026-12-18T17:42:42Z"
+  "tcon9-site": "2026-12-18T21:56:23Z",
+  "techconnect-aideathon-site": "2026-12-18T21:56:23Z",
+  "ctftime-ph": "2026-12-18T21:56:23Z",
+  "inquirer-tech": "2026-12-18T21:56:23Z",
+  "bitpinas": "2026-12-18T21:56:23Z",
+  "bitpinas-hackathon-tag": "2026-12-18T21:56:23Z",
+  "newsbytes": "2026-12-18T21:56:23Z",
+  "tribune": "2026-12-18T21:56:23Z",
+  "mindanao-gold-star": "2026-12-18T21:56:23Z",
+  "sunstar-hackathon-tag": "2026-12-18T21:56:23Z",
+  "cebu-daily-news": "2026-12-18T21:56:23Z",
+  "the-post": "2026-12-18T21:56:23Z",
+  "insiderph": "2026-12-18T21:56:23Z",
+  "pna-home": "2026-12-18T21:56:23Z",
+  "dost-asti": "2026-12-18T21:56:23Z",
+  "devcon": "2026-12-18T21:56:23Z",
+  "circuitrocks-events": "2026-12-18T21:56:23Z",
+  "rtu": "2026-12-18T21:56:23Z",
+  "upm": "2026-12-18T21:56:23Z",
+  "national-u": "2026-12-18T21:56:23Z",
+  "feutech": "2026-12-18T21:56:23Z",
+  "slu": "2026-12-18T21:56:23Z",
+  "hau": "2026-12-18T21:56:23Z",
+  "bicol-u": "2026-12-18T21:56:23Z",
+  "cit-u": "2026-12-18T21:56:23Z",
+  "su": "2026-12-18T21:56:23Z",
+  "chmsu": "2026-12-18T21:56:23Z",
+  "antique-spride": "2026-12-18T21:56:23Z",
+  "gsu-cst": "2026-12-18T21:56:23Z",
+  "uptacloban": "2026-12-18T21:56:23Z",
+  "vsu": "2026-12-18T21:56:23Z",
+  "adzu": "2026-12-18T21:56:23Z",
+  "imcc": "2026-12-18T21:56:23Z",
+  "upmin": "2026-12-18T21:56:23Z",
+  "usep-ic": "2026-12-18T21:56:23Z",
+  "usm": "2026-12-18T21:56:23Z",
+  "ndmc": "2026-12-18T21:56:23Z",
+  "carsu": "2026-12-18T21:56:23Z"
  },
  "_sites": {
   "ctftime-ph": {
@@ -99,24 +99,23 @@
    "feeds": []
   },
   "circuitrocks-events": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": true,
    "feeds": [
     "https://event.circuit.rocks/feed/"
    ],
-   "search_at": "2026-12-18T17:42:42Z",
-   "home_error": "https://event.circuit.rocks/: robots.txt could not be read"
+   "search_at": "2026-12-18T17:42:42Z"
   },
   "rtu": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": true,
    "feeds": [
     "https://www.rtu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z"
+   "search_at": "2026-12-18T21:56:23Z"
   },
   "upm": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": true,
    "feeds": [
     "https://www.upm.edu.ph/feed/"
@@ -124,30 +123,30 @@
    "search_at": "2026-12-18T17:42:42Z"
   },
   "national-u": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "home_error": "https://www.national-u.edu.ph/: HTTP 403"
   },
   "feutech": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": false,
    "feeds": []
   },
   "slu": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": true,
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z",
+   "search_at": "2026-12-18T21:56:23Z",
    "home_error": "https://www.slu.edu.ph/: robots.txt could not be read"
   },
   "hau": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": false,
    "feeds": []
   },
   "bicol-u": {
-   "home_at": "2026-12-17T19:43:48Z",
+   "home_at": "2026-12-18T21:56:23Z",
    "wordpress": true,
    "feeds": [
     "https://bicol-u.edu.ph/feed/"
@@ -160,7 +159,7 @@
    "feeds": [
     "https://cit.edu/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z"
+   "search_at": "2026-12-18T21:56:23Z"
   },
   "su": {
    "home_at": "2026-12-18T05:16:33Z",
@@ -173,7 +172,7 @@
    "feeds": [
     "https://chmsu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z"
+   "search_at": "2026-12-18T21:56:23Z"
   },
   "antique-spride": {
    "home_at": "2026-12-18T05:16:33Z",
@@ -181,7 +180,7 @@
    "feeds": [
     "https://antiquespride.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z",
+   "search_at": "2026-12-18T21:56:23Z",
    "home_error": "https://www.antiquespride.edu.ph/: HTTP 403"
   },
   "gsu-cst": {
@@ -190,7 +189,7 @@
    "feeds": [
     "https://cst.gsu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z",
+   "search_at": "2026-12-18T21:56:23Z",
    "home_error": "https://cst.gsu.edu.ph/: robots.txt could not be read"
   },
   "uptacloban": {
@@ -199,7 +198,7 @@
    "feeds": [
     "https://www.uptacloban.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z"
+   "search_at": "2026-12-18T21:56:23Z"
   },
   "vsu": {
    "home_at": "2026-12-18T05:16:33Z",
@@ -212,7 +211,7 @@
    "feeds": [
     "https://adzu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-17T19:43:48Z"
+   "search_at": "2026-12-18T21:56:23Z"
   },
   "imcc": {
    "home_at": "2026-12-18T11:23:39Z",
@@ -270,12 +269,12 @@
    "events": []
   },
   "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/": {
-   "hash": "324d93a2e9a3eeb5",
-   "at": "2026-12-16T18:55:26Z",
+   "hash": "5ad0eaebabac145c",
+   "at": "2026-12-18T21:56:23Z",
    "events": [
     {
-     "name": "2026 rSCENE 48-Hour Hackathon",
-     "organizer": "rSCENE (Regional Smart Communities Exposition and Networking Engagement) / DOST",
+     "name": "2026 rSCENE 48-hour Hackathon",
+     "organizer": "rSCENE",
      "mode": "onsite",
      "venue": "Catbalogan City",
      "city": "Catbalogan City",
@@ -287,7 +286,7 @@
      "end": "2026-10-08T00:00:00+08:00",
      "deadline": "2026-10-06T00:00:00+08:00",
      "deadline_is_estimate": true,
-     "eligibility": "Student teams representing respective municipalities and cities",
+     "eligibility": "Student teams representing municipalities and cities",
      "themes": [
       "water security",
       "smart communities"
@@ -297,10 +296,8 @@
      "official_url": "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/",
      "registration_closed": true,
      "category": "hackathon",
-     "results": "UP Tacloban (PIA WaterBack) emerged as champions, besting 10 other student teams.",
-     "ai_checks": [
-      "province 'Samar' dropped: not in the page text"
-     ],
+     "results": "Champions: Honey Joy B. Mora, Desirre Bless I. Barbosa, and Rolf Genree L. Garces (UP Tacloban representing LGU Tacloban City) with project PIA WaterBack",
+     "ai_checks": null,
      "extraction": "llm"
     }
    ]
@@ -450,11 +447,11 @@
    ]
   },
   "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/": {
-   "hash": "6ee428d836810c9c",
-   "at": "2026-12-16T18:55:26Z",
+   "hash": "be950b712513ac88",
+   "at": "2026-12-18T21:56:23Z",
    "events": [
     {
-     "name": "Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
+     "name": "2026 Data, AI & Policy APAC Hackathon: Financial Health Frontiers",
      "organizer": null,
      "mode": "onsite",
      "venue": "Asian Institute of Management",
@@ -467,7 +464,7 @@
      "end": "2026-11-06T00:00:00+08:00",
      "deadline": "2026-11-04T00:00:00+08:00",
      "deadline_is_estimate": true,
-     "eligibility": null,
+     "eligibility": "University students and recent graduates across the Asia-Pacific region",
      "themes": [
       "Financial Health",
       "Data",
@@ -678,6 +675,44 @@
    "hash": "9d9d372719a7ab36",
    "at": "2026-12-13T00:04:42Z",
    "events": []
+  },
+  "https://chmsu.edu.ph/chmsu-team-bags-3rd-runner-up-in-dict-hackforgov5-regionals-student-qualifies-for-nationals/": {
+   "hash": "dae9b9d84406016a",
+   "at": "2026-12-18T21:56:23Z",
+   "events": [
+    {
+     "name": "HackForGov5 2026 Negros Island Region (NIR) Regionals",
+     "organizer": "Department of Information and Communications Technology (DICT)",
+     "mode": "onsite",
+     "venue": "Roy’s Hotel and Convention Center",
+     "city": "Bacolod City",
+     "province": null,
+     "country": "Philippines",
+     "lat": null,
+     "lon": null,
+     "start": "2026-10-12T00:00:00+08:00",
+     "end": "2026-10-12T00:00:00+08:00",
+     "deadline": "2026-10-12T00:00:00+08:00",
+     "deadline_is_estimate": true,
+     "eligibility": "Students from universities and colleges across the region",
+     "themes": [
+      "Open Source Intelligence (OSINT)",
+      "web application security",
+      "network forensics",
+      "cryptography",
+      "reverse engineering",
+      "cybersecurity"
+     ],
+     "prize": null,
+     "registration_url": "https://chmsu.edu.ph/chmsu-team-bags-3rd-runner-up-in-dict-hackforgov5-regionals-student-qualifies-for-nationals/",
+     "official_url": "https://chmsu.edu.ph/chmsu-team-bags-3rd-runner-up-in-dict-hackforgov5-regionals-student-qualifies-for-nationals/",
+     "registration_closed": true,
+     "category": "ctf",
+     "results": "CHMSU's Team StuXNet bagged 3rd runner-up, and Lance Eduard Libuna emerged as the regional top scorer.",
+     "ai_checks": null,
+     "extraction": "llm"
+    }
+   ]
   }
  },
  "https://cit.edu/2026/08/21/asean-ai-hackathon-champion-cit-u/": {
@@ -685,7 +720,7 @@
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-conquers-the-2026-rscene-48-hour-hackathon/": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://su.edu.ph/news/su-places-third-in-hackforgov-5-nir-regional-competition/": {
@@ -870,19 +905,19 @@
  },
  "_ai_fail": {},
  "https://www.feutech.edu.ph/content/features/feu-tech-crowned-champion-at-national-cybersecurity-ctf-tournament": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/feu-tech-students-are-champions-of-digitalization-at-bpi-data-wave-2025": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://www.feutech.edu.ph/content/features/5-study-hacks-perfect-for-college-students": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 0
  },
  "https://mindanaogoldstardaily.com/msu-gensans-pwngenius-wins-region-xii-hackforgov-2026-grand-championship": {
@@ -894,7 +929,7 @@
   "found": 1
  },
  "https://chmsu.edu.ph/chmsu-team-bags-3rd-runner-up-in-dict-hackforgov5-regionals-student-qualifies-for-nationals/": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://www.usm.edu.ph/usm-students-win-championship-first-runner-up-in-hackforgov-5-2026-batch-2/": {
@@ -902,11 +937,11 @@
   "found": 1
  },
  "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/": {
-  "checked": "2026-12-17T19:43:48Z",
+  "checked": "2026-12-18T21:56:23Z",
   "found": 1
  },
  "https://event.circuit.rocks/event/haven-metro-manila-2026-hack-club-game-jam/": {

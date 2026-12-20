@@ -1,47 +1,47 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-20T08:05:25Z",
-  "techconnect-aideathon-site": "2026-12-20T08:05:25Z",
-  "ctftime-ph": "2026-12-20T08:05:25Z",
-  "inquirer-tech": "2026-12-20T08:05:25Z",
-  "bitpinas": "2026-12-20T08:05:25Z",
-  "bitpinas-hackathon-tag": "2026-12-20T08:05:25Z",
-  "newsbytes": "2026-12-20T08:05:25Z",
-  "tribune": "2026-12-20T08:05:25Z",
-  "mindanao-gold-star": "2026-12-20T08:05:25Z",
-  "sunstar-hackathon-tag": "2026-12-20T08:05:25Z",
-  "cebu-daily-news": "2026-12-20T08:05:25Z",
-  "the-post": "2026-12-20T08:05:25Z",
-  "insiderph": "2026-12-20T08:05:25Z",
-  "pna-home": "2026-12-20T08:05:25Z",
-  "dost-asti": "2026-12-20T08:05:25Z",
-  "devcon": "2026-12-20T08:05:25Z",
-  "circuitrocks-events": "2026-12-20T08:05:25Z",
-  "rtu": "2026-12-20T08:05:25Z",
-  "upm": "2026-12-20T08:05:25Z",
-  "national-u": "2026-12-20T08:05:25Z",
-  "feutech": "2026-12-20T08:05:25Z",
-  "slu": "2026-12-20T08:05:25Z",
-  "hau": "2026-12-20T08:05:25Z",
-  "bicol-u": "2026-12-20T08:05:25Z",
-  "cit-u": "2026-12-20T08:05:25Z",
-  "su": "2026-12-20T08:05:25Z",
-  "chmsu": "2026-12-20T08:05:25Z",
-  "antique-spride": "2026-12-20T08:05:25Z",
-  "gsu-cst": "2026-12-20T08:05:25Z",
-  "uptacloban": "2026-12-20T08:05:25Z",
-  "vsu": "2026-12-20T08:05:25Z",
-  "adzu": "2026-12-20T08:05:25Z",
-  "imcc": "2026-12-20T08:05:25Z",
-  "upmin": "2026-12-20T08:05:25Z",
-  "usep-ic": "2026-12-20T08:05:25Z",
-  "usm": "2026-12-20T08:05:25Z",
-  "ndmc": "2026-12-20T08:05:25Z",
-  "carsu": "2026-12-20T08:05:25Z"
+  "tcon9-site": "2026-12-20T14:30:25Z",
+  "techconnect-aideathon-site": "2026-12-20T14:30:25Z",
+  "ctftime-ph": "2026-12-20T14:30:25Z",
+  "inquirer-tech": "2026-12-20T14:30:25Z",
+  "bitpinas": "2026-12-20T14:30:25Z",
+  "bitpinas-hackathon-tag": "2026-12-20T14:30:25Z",
+  "newsbytes": "2026-12-20T14:30:25Z",
+  "tribune": "2026-12-20T14:30:25Z",
+  "mindanao-gold-star": "2026-12-20T14:30:25Z",
+  "sunstar-hackathon-tag": "2026-12-20T14:30:25Z",
+  "cebu-daily-news": "2026-12-20T14:30:25Z",
+  "the-post": "2026-12-20T14:30:25Z",
+  "insiderph": "2026-12-20T14:30:25Z",
+  "pna-home": "2026-12-20T14:30:25Z",
+  "dost-asti": "2026-12-20T14:30:25Z",
+  "devcon": "2026-12-20T14:30:25Z",
+  "circuitrocks-events": "2026-12-20T14:30:25Z",
+  "rtu": "2026-12-20T14:30:25Z",
+  "upm": "2026-12-20T14:30:25Z",
+  "national-u": "2026-12-20T14:30:25Z",
+  "feutech": "2026-12-20T14:30:25Z",
+  "slu": "2026-12-20T14:30:25Z",
+  "hau": "2026-12-20T14:30:25Z",
+  "bicol-u": "2026-12-20T14:30:25Z",
+  "cit-u": "2026-12-20T14:30:25Z",
+  "su": "2026-12-20T14:30:25Z",
+  "chmsu": "2026-12-20T14:30:25Z",
+  "antique-spride": "2026-12-20T14:30:25Z",
+  "gsu-cst": "2026-12-20T14:30:25Z",
+  "uptacloban": "2026-12-20T14:30:25Z",
+  "vsu": "2026-12-20T14:30:25Z",
+  "adzu": "2026-12-20T14:30:25Z",
+  "imcc": "2026-12-20T14:30:25Z",
+  "upmin": "2026-12-20T14:30:25Z",
+  "usep-ic": "2026-12-20T14:30:25Z",
+  "usm": "2026-12-20T14:30:25Z",
+  "ndmc": "2026-12-20T14:30:25Z",
+  "carsu": "2026-12-20T14:30:25Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-12-19T20:15:12Z"
+   "fetched_at": "2026-12-20T14:30:25Z"
   },
   "newsbytes": {
    "home_at": "2026-12-19T20:15:12Z",
@@ -213,7 +213,7 @@
    "search_at": "2026-12-19T23:03:08Z"
   },
   "imcc": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": true,
    "feeds": [
     "https://imcc.edu.ph/feed/"
@@ -221,7 +221,7 @@
    "search_at": "2026-12-20T08:05:25Z"
   },
   "upmin": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": true,
    "feeds": [
     "https://upmin.edu.ph/feed/"
@@ -229,7 +229,7 @@
    "search_at": "2026-12-19T20:15:12Z"
   },
   "usep-ic": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": true,
    "feeds": [
     "https://usep.edu.ph/ic/feed/"
@@ -237,7 +237,7 @@
    "search_at": "2026-12-20T08:05:25Z"
   },
   "usm": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": true,
    "feeds": [
     "https://www.usm.edu.ph/feed/"
@@ -245,14 +245,14 @@
    "search_at": "2026-12-20T08:05:25Z"
   },
   "ndmc": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": false,
    "feeds": [
     "https://www.ndmc.edu.ph/rss.xml"
    ]
   },
   "carsu": {
-   "home_at": "2026-12-19T12:14:19Z",
+   "home_at": "2026-12-20T14:30:25Z",
    "wordpress": true,
    "feeds": [
     "https://www.carsu.edu.ph/feed/"
@@ -440,39 +440,6 @@
      "registration_closed": true,
      "category": "ctf",
      "results": "P@wndes@l (University of Southern Mindanao) emerged as champion and P@wnd3Coc0 placed first runner-up.",
-     "ai_checks": null,
-     "extraction": "llm"
-    }
-   ]
-  },
-  "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/": {
-   "hash": "d6f2ff6c4eea14b8",
-   "at": "2026-11-20T11:33:04Z",
-   "events": [
-    {
-     "name": "TALISIK Hackathon Challenge 2026",
-     "organizer": "Department of Science and Technology (DOST)",
-     "mode": "unspecified",
-     "venue": null,
-     "city": null,
-     "province": "Negros Island Region",
-     "country": "Philippines",
-     "lat": null,
-     "lon": null,
-     "start": null,
-     "end": null,
-     "deadline": null,
-     "deadline_is_estimate": true,
-     "eligibility": "Students",
-     "themes": [
-      "Disaster Risk Reduction and Management"
-     ],
-     "prize": null,
-     "registration_url": "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/",
-     "official_url": "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/",
-     "registration_closed": null,
-     "category": "hackathon",
-     "results": "CHMSU BSIT students qualified as finalists in the College Disaster Risk Reduction and Management (DRRM) Category.",
      "ai_checks": null,
      "extraction": "llm"
     }

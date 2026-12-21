@@ -1,43 +1,43 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-21T05:33:24Z",
-  "techconnect-aideathon-site": "2026-12-21T05:33:24Z",
-  "ctftime-ph": "2026-12-21T05:33:24Z",
-  "inquirer-tech": "2026-12-21T05:33:24Z",
-  "bitpinas": "2026-12-21T05:33:24Z",
-  "bitpinas-hackathon-tag": "2026-12-21T05:33:24Z",
-  "newsbytes": "2026-12-21T05:33:24Z",
-  "tribune": "2026-12-21T05:33:24Z",
-  "mindanao-gold-star": "2026-12-21T05:33:24Z",
-  "sunstar-hackathon-tag": "2026-12-21T05:33:24Z",
-  "cebu-daily-news": "2026-12-21T05:33:24Z",
-  "the-post": "2026-12-21T05:33:24Z",
-  "insiderph": "2026-12-21T05:33:24Z",
-  "pna-home": "2026-12-21T05:33:24Z",
-  "dost-asti": "2026-12-21T05:33:24Z",
-  "devcon": "2026-12-21T05:33:24Z",
-  "circuitrocks-events": "2026-12-21T05:33:24Z",
-  "rtu": "2026-12-21T05:33:24Z",
-  "upm": "2026-12-21T05:33:24Z",
-  "national-u": "2026-12-21T05:33:24Z",
-  "feutech": "2026-12-21T05:33:24Z",
-  "slu": "2026-12-21T05:33:24Z",
-  "hau": "2026-12-21T05:33:24Z",
-  "bicol-u": "2026-12-21T05:33:24Z",
-  "cit-u": "2026-12-21T05:33:24Z",
-  "su": "2026-12-21T05:33:24Z",
-  "chmsu": "2026-12-21T05:33:24Z",
-  "antique-spride": "2026-12-21T05:33:24Z",
-  "gsu-cst": "2026-12-21T05:33:24Z",
-  "uptacloban": "2026-12-21T05:33:24Z",
-  "vsu": "2026-12-21T05:33:24Z",
-  "adzu": "2026-12-21T05:33:24Z",
-  "imcc": "2026-12-21T05:33:24Z",
-  "upmin": "2026-12-21T05:33:24Z",
-  "usep-ic": "2026-12-21T05:33:24Z",
-  "usm": "2026-12-21T05:33:24Z",
-  "ndmc": "2026-12-21T05:33:24Z",
-  "carsu": "2026-12-21T05:33:24Z"
+  "tcon9-site": "2026-12-21T15:09:03Z",
+  "techconnect-aideathon-site": "2026-12-21T15:09:03Z",
+  "ctftime-ph": "2026-12-21T15:09:03Z",
+  "inquirer-tech": "2026-12-21T15:09:03Z",
+  "bitpinas": "2026-12-21T15:09:03Z",
+  "bitpinas-hackathon-tag": "2026-12-21T15:09:03Z",
+  "newsbytes": "2026-12-21T15:09:03Z",
+  "tribune": "2026-12-21T15:09:03Z",
+  "mindanao-gold-star": "2026-12-21T15:09:03Z",
+  "sunstar-hackathon-tag": "2026-12-21T15:09:03Z",
+  "cebu-daily-news": "2026-12-21T15:09:03Z",
+  "the-post": "2026-12-21T15:09:03Z",
+  "insiderph": "2026-12-21T15:09:03Z",
+  "pna-home": "2026-12-21T15:09:03Z",
+  "dost-asti": "2026-12-21T15:09:03Z",
+  "devcon": "2026-12-21T15:09:03Z",
+  "circuitrocks-events": "2026-12-21T15:09:03Z",
+  "rtu": "2026-12-21T15:09:03Z",
+  "upm": "2026-12-21T15:09:03Z",
+  "national-u": "2026-12-21T15:09:03Z",
+  "feutech": "2026-12-21T15:09:03Z",
+  "slu": "2026-12-21T15:09:03Z",
+  "hau": "2026-12-21T15:09:03Z",
+  "bicol-u": "2026-12-21T15:09:03Z",
+  "cit-u": "2026-12-21T15:09:03Z",
+  "su": "2026-12-21T15:09:03Z",
+  "chmsu": "2026-12-21T15:09:03Z",
+  "antique-spride": "2026-12-21T15:09:03Z",
+  "gsu-cst": "2026-12-21T15:09:03Z",
+  "uptacloban": "2026-12-21T15:09:03Z",
+  "vsu": "2026-12-21T15:09:03Z",
+  "adzu": "2026-12-21T15:09:03Z",
+  "imcc": "2026-12-21T15:09:03Z",
+  "upmin": "2026-12-21T15:09:03Z",
+  "usep-ic": "2026-12-21T15:09:03Z",
+  "usm": "2026-12-21T15:09:03Z",
+  "ndmc": "2026-12-21T15:09:03Z",
+  "carsu": "2026-12-21T15:09:03Z"
  },
  "_sites": {
   "ctftime-ph": {
@@ -154,7 +154,7 @@
    "search_at": "2026-12-21T05:33:24Z"
   },
   "cit-u": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://cit.edu/feed/"
@@ -162,12 +162,12 @@
    "search_at": "2026-12-21T05:33:24Z"
   },
   "su": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": false,
    "feeds": []
   },
   "chmsu": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://chmsu.edu.ph/feed/"
@@ -175,7 +175,7 @@
    "search_at": "2026-12-21T05:33:24Z"
   },
   "antique-spride": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://antiquespride.edu.ph/feed/"
@@ -184,7 +184,7 @@
    "home_error": "https://www.antiquespride.edu.ph/: HTTP 403"
   },
   "gsu-cst": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://cst.gsu.edu.ph/feed/"
@@ -193,7 +193,7 @@
    "home_error": "https://cst.gsu.edu.ph/: robots.txt could not be read"
   },
   "uptacloban": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://www.uptacloban.edu.ph/feed/"
@@ -201,12 +201,12 @@
    "search_at": "2026-12-21T05:33:24Z"
   },
   "vsu": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": false,
    "feeds": []
   },
   "adzu": {
-   "home_at": "2026-12-20T08:05:25Z",
+   "home_at": "2026-12-21T15:09:03Z",
    "wordpress": true,
    "feeds": [
     "https://adzu.edu.ph/feed/"
@@ -219,7 +219,7 @@
    "feeds": [
     "https://imcc.edu.ph/feed/"
    ],
-   "search_at": "2026-12-20T08:05:25Z"
+   "search_at": "2026-12-21T15:09:03Z"
   },
   "upmin": {
    "home_at": "2026-12-20T14:30:25Z",
@@ -235,7 +235,7 @@
    "feeds": [
     "https://usep.edu.ph/ic/feed/"
    ],
-   "search_at": "2026-12-20T08:05:25Z"
+   "search_at": "2026-12-21T15:09:03Z"
   },
   "usm": {
    "home_at": "2026-12-20T14:30:25Z",
@@ -243,7 +243,7 @@
    "feeds": [
     "https://www.usm.edu.ph/feed/"
    ],
-   "search_at": "2026-12-20T08:05:25Z"
+   "search_at": "2026-12-21T15:09:03Z"
   },
   "ndmc": {
    "home_at": "2026-12-20T14:30:25Z",
@@ -258,7 +258,7 @@
    "feeds": [
     "https://www.carsu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-20T08:05:25Z"
+   "search_at": "2026-12-21T15:09:03Z"
   }
  },
  "_queue": {},
@@ -748,6 +748,11 @@
      "extraction": "llm"
     }
    ]
+  },
+  "https://cebudailynews.inquirer.net/796203/mistaken-identity-man-hacks-50-year-old-in-basak-san-nicolas": {
+   "hash": "d230c46929915c9e",
+   "at": "2026-12-21T15:09:03Z",
+   "events": []
   }
  },
  "https://cit.edu/2026/08/21/asean-ai-hackathon-champion-cit-u/": {
@@ -831,7 +836,7 @@
   "found": 0
  },
  "https://imcc.edu.ph/college-of-computer-studies-brings-home-overall-championship-in-cyber-skills-challenge-2026/": {
-  "checked": "2026-12-20T08:05:25Z",
+  "checked": "2026-12-21T15:09:03Z",
   "found": 1
  },
  "https://www.uptacloban.edu.ph/up-tacloban-holds-chancellorship-turnover-ceremony/": {
@@ -968,7 +973,7 @@
   "found": 1
  },
  "https://www.usm.edu.ph/usm-students-win-championship-first-runner-up-in-hackforgov-5-2026-batch-2/": {
-  "checked": "2026-12-20T08:05:25Z",
+  "checked": "2026-12-21T15:09:03Z",
   "found": 1
  },
  "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/": {
@@ -986,5 +991,9 @@
  "https://www.usm.edu.ph/usm-student-leads-wildcard-team-to-historic-podium-finish-in-hack4gov-5-national-competition/": {
   "checked": "2026-12-21T05:33:24Z",
   "found": 1
+ },
+ "https://cebudailynews.inquirer.net/796203/mistaken-identity-man-hacks-50-year-old-in-basak-san-nicolas": {
+  "checked": "2026-12-21T15:09:03Z",
+  "found": 0
  }
 }

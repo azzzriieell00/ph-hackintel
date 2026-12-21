@@ -121,5 +121,21 @@
    "display_name": "Baguio, Cordillera Administrative Region, 2600, Philippines"
   }
  ],
- "metro manila venue tba via hack club ph metro manila philippines": []
+ "metro manila venue tba via hack club ph metro manila philippines": [],
+ "novotel manila araneta quezon philippines": [
+  {
+   "lat": 14.6200696,
+   "lon": 121.0541476,
+   "category": "tourism",
+   "type": "hotel",
+   "display_name": "Novotel, General Aguinaldo Avenue, Araneta City, Socorro, Cubao, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1109, Philippines"
+  },
+  {
+   "lat": 14.6200825,
+   "lon": 121.0544334,
+   "category": "highway",
+   "type": "bus_stop",
+   "display_name": "Novotel, General Aguinaldo Avenue, Araneta City, Socorro, Cubao, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1109, Philippines"
+  }
+ ]
 }

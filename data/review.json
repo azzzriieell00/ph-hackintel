@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:56:58Z",
+ "generated_at": "2026-12-23T13:43:27Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -30,12 +30,6 @@
    "id": "cyber-skills-challenge-iligan-2026",
    "url": null,
    "reason": "finished more than 62 days ago"
-  },
-  {
-   "name": "NeuroBuild AI Challenge Hackathon",
-   "id": "neurobuild-ai-challenge-hackathon-f4f865",
-   "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
-   "reason": "no deadline or event date"
   },
   {
    "name": "TALISIK Hackathon Challenge 2026",
@@ -71,6 +65,12 @@
    "name": "1st Hackathon Competition of Usher Technologies",
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "url": "https://www.feutech.edu.ph/content/features/engineering-students-emerge-as-champions-in-1st-hackathon-competition-of-usher-technologies",
+   "reason": "no deadline or event date"
+  },
+  {
+   "name": "NeuroBuild AI Challenge Hackathon",
+   "id": "neurobuild-ai-challenge-hackathon-f4f865",
+   "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
    "reason": "no deadline or event date"
   },
   {

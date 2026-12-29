@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-29T09:29:57Z",
+ "generated_at": "2026-12-29T17:57:39Z",
  "generator": "PH HackIntel pipeline 2.0",
  "offline_run": false,
  "llm_enabled": true,
  "llm": {
   "provider": "gemini",
-  "model": null,
+  "model": "models/gemini-3.5-flash-lite",
   "chain": [
    {
     "provider": "gemini",
-    "model": null,
-    "requests_this_run": 0,
-    "requests_today": 0,
+    "model": "models/gemini-3.5-flash-lite",
+    "requests_this_run": 2,
+    "requests_today": 2,
     "paused_until": null,
     "skipped": null
    },
    {
     "provider": "groq",
-    "model": null,
-    "requests_this_run": 0,
-    "requests_today": 0,
+    "model": "openai/gpt-oss-120b",
+    "requests_this_run": 1,
+    "requests_today": 1,
     "paused_until": null,
     "skipped": null
    },
@@ -40,8 +40,8 @@
     "skipped": null
    }
   ],
-  "requests_this_run": 0,
-  "requests_today": 0,
+  "requests_this_run": 3,
+  "requests_today": 3,
   "daily_cap": 120,
   "stopped": null
  },
@@ -49,14 +49,14 @@
   "sources_total": 38,
   "sources_scanned": 38,
   "sources_skipped": 0,
-  "pages_opened": 2,
+  "pages_opened": 5,
   "queued_from_earlier": 0,
-  "links_considered": 8,
-  "duration_s": 194.9,
+  "links_considered": 9,
+  "duration_s": 272.0,
   "pending_links": 0,
   "feeds_known": 21,
-  "ai_pages_read": 0,
-  "ai_cache_hits": 4,
+  "ai_pages_read": 2,
+  "ai_cache_hits": 2,
   "candidates": 12
  },
  "sources": [
@@ -99,7 +99,7 @@
    "url": "https://ctftime.org/api/v1/events/",
    "errors": [],
    "notes": [
-    "not due yet; events from the last read are carried over"
+    "79 CTFs listed in the window, 0 onsite in the Philippines"
    ],
    "found": 0,
    "pages": 0,
@@ -164,10 +164,12 @@
    "type": "site",
    "url": "https://newsbytes.ph/",
    "errors": [],
-   "notes": [],
-   "found": 0,
-   "pages": 0,
-   "ai_read": 0,
+   "notes": [
+    "site search seems to ignore the query; only matching headlines kept"
+   ],
+   "found": 1,
+   "pages": 2,
+   "ai_read": 2,
    "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
@@ -175,7 +177,7 @@
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 0
+   "leads": 3
   },
   {
    "id": "tribune",
@@ -223,10 +225,11 @@
    "errors": [],
    "notes": [],
    "found": 0,
-   "pages": 0,
+   "pages": 2,
    "ai_read": 0,
    "ai_cache_hits": 0,
    "deferred": 0,
+   "old_pages_skipped": 2,
    "ok": true,
    "needs_llm": 0,
    "leads": 0
@@ -236,8 +239,12 @@
    "name": "Cebu Daily News",
    "type": "site",
    "url": "https://cebudailynews.inquirer.net/",
-   "errors": [],
-   "notes": [],
+   "errors": [
+    "https://cebudailynews.inquirer.net/: HTTP 403"
+   ],
+   "notes": [
+    "site search skipped: HTTP 403"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -246,7 +253,7 @@
    "feeds": [
     "https://cebudailynews.inquirer.net/feed/"
    ],
-   "ok": true,
+   "ok": false,
    "needs_llm": 0,
    "leads": 0
   },
@@ -312,9 +319,12 @@
    "type": "site",
    "url": "https://asti.dost.gov.ph/",
    "errors": [
+    "https://asti.dost.gov.ph/: robots.txt could not be read",
     "https://asti.dost.gov.ph/feed/: robots.txt could not be read"
    ],
-   "notes": [],
+   "notes": [
+    "site search skipped: robots.txt could not be read"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -351,21 +361,19 @@
    "name": "Circuitrocks events",
    "type": "site",
    "url": "https://event.circuit.rocks/",
-   "errors": [
-    "https://event.circuit.rocks/feed/: robots.txt could not be read"
-   ],
+   "errors": [],
    "notes": [],
-   "found": 0,
-   "pages": 0,
+   "found": 1,
+   "pages": 1,
    "ai_read": 0,
    "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://event.circuit.rocks/feed/"
    ],
-   "ok": false,
+   "ok": true,
    "needs_llm": 0,
-   "leads": 0
+   "leads": 1
   },
   {
    "id": "rtu",
@@ -373,9 +381,7 @@
    "type": "site",
    "url": "https://www.rtu.edu.ph/",
    "errors": [],
-   "notes": [
-    "https://www.rtu.edu.ph/feed/: no feed entries"
-   ],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -394,7 +400,9 @@
    "type": "site",
    "url": "https://www.upm.edu.ph/",
    "errors": [],
-   "notes": [],
+   "notes": [
+    "site search seems to ignore the query; only matching headlines kept"
+   ],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -563,7 +571,6 @@
    "type": "site",
    "url": "https://www.antiquespride.edu.ph/",
    "errors": [
-    "https://www.antiquespride.edu.ph/: HTTP 403",
     "https://antiquespride.edu.ph/feed/: HTTP 403"
    ],
    "notes": [],
@@ -585,7 +592,6 @@
    "type": "site",
    "url": "https://cst.gsu.edu.ph/",
    "errors": [
-    "https://cst.gsu.edu.ph/: robots.txt could not be read",
     "https://cst.gsu.edu.ph/feed/: robots.txt could not be read"
    ],
    "notes": [],
@@ -665,10 +671,10 @@
    "url": "https://imcc.edu.ph/",
    "errors": [],
    "notes": [],
-   "found": 1,
-   "pages": 1,
+   "found": 0,
+   "pages": 0,
    "ai_read": 0,
-   "ai_cache_hits": 1,
+   "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://imcc.edu.ph/feed/"
@@ -721,20 +727,18 @@
    "type": "site",
    "url": "https://www.usm.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
-   "found": 1,
-   "pages": 1,
+   "notes": [],
+   "found": 0,
+   "pages": 0,
    "ai_read": 0,
-   "ai_cache_hits": 1,
+   "ai_cache_hits": 0,
    "deferred": 0,
    "feeds": [
     "https://www.usm.edu.ph/feed/"
    ],
    "ok": true,
    "needs_llm": 0,
-   "leads": 3
+   "leads": 1
   },
   {
    "id": "ndmc",
@@ -761,9 +765,7 @@
    "type": "site",
    "url": "https://www.carsu.edu.ph/",
    "errors": [],
-   "notes": [
-    "site search seems to ignore the query; only matching headlines kept"
-   ],
+   "notes": [],
    "found": 0,
    "pages": 0,
    "ai_read": 0,
@@ -889,7 +891,7 @@
    "last_verified": "2026-12-03T11:31:25Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 13.7565,
    "lon": 121.0583,
    "precision": "CITY",
@@ -959,7 +961,7 @@
    "last_verified": "2026-11-27T08:24:26Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 16.42929,
    "lon": 120.59504,
    "precision": "EXACT",
@@ -1031,7 +1033,7 @@
    "last_verified": "2026-11-20T11:33:04Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 14.676,
    "lon": 121.0437,
    "precision": "CITY",
@@ -1095,7 +1097,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-28T17:44:26Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "precision": "CITY",
    "location_check": "PROVINCE_FROM_MAP",
    "is_new": false,
@@ -1114,8 +1116,7 @@
       "documented by a published source"
      ]
     ]
-   },
-   "carried_over": true
+   }
   },
   {
    "name": "Region XII HackForGov 2026",
@@ -1259,7 +1260,8 @@
       "pin is inside the province the source names"
      ]
     ]
-   }
+   },
+   "carried_over": true
   },
   {
    "id": "marinduque-innovation-fest-hackathon-2026",
@@ -1292,7 +1294,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 13.4467,
    "lon": 121.8399,
    "precision": "CITY",
@@ -1395,7 +1397,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 8.94627,
    "lon": 125.52941,
    "precision": "EXACT",
@@ -1468,7 +1470,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 6.9214,
    "lon": 122.079,
    "precision": "CITY",
@@ -1540,7 +1542,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 10.61216,
    "lon": 122.92613,
    "precision": "EXACT",
@@ -1617,7 +1619,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 13.9373,
    "lon": 121.617,
    "precision": "CITY",
@@ -1685,7 +1687,7 @@
    "last_verified": null,
    "link_failures": null,
    "link_status": null,
-   "last_seen": "2026-12-29T09:29:57Z",
+   "last_seen": "2026-12-29T17:57:39Z",
    "lat": 8.228,
    "lon": 124.2452,
    "precision": "CITY",
@@ -1723,6 +1725,82 @@
    "hold_reason": "finished more than 62 days ago"
   },
   {
+   "name": "NeuroBuild AI Challenge Hackathon",
+   "organizer": "Mapúa Education Group (MEG) in collaboration with Arizona State University (ASU)",
+   "mode": "onsite",
+   "venue": "Mapúa University Makati campus",
+   "city": "Makati",
+   "province": "Metro Manila",
+   "country": "Philippines",
+   "lat": 14.5547,
+   "lon": 121.0244,
+   "start": null,
+   "end": null,
+   "deadline": null,
+   "deadline_is_estimate": true,
+   "eligibility": "Mapúa University, Mapúa Malayan Colleges Laguna, and Mapúa Malayan Colleges Mindanao students (interdisciplinary teams)",
+   "themes": [
+    "AI",
+    "neurodivergence",
+    "dyslexia",
+    "autism",
+    "education",
+    "accessibility"
+   ],
+   "prize": null,
+   "registration_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
+   "official_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
+   "registration_closed": true,
+   "category": "hackathon",
+   "results": "Won by 'Hey, ABI!' from Mapúa University (1st place), 'Pawmigo' from Mapúa University (2nd place), and 'Lumi' from Mapúa Malayan Colleges Laguna (3rd place).",
+   "ai_checks": [
+    "province 'Metro Manila' dropped: not in the page text"
+   ],
+   "extraction": "llm",
+   "source_id": "newsbytes",
+   "sources": [
+    {
+     "label": "NewsBytes.PH",
+     "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners"
+    }
+   ],
+   "id": "neurobuild-ai-challenge-hackathon-f4f865",
+   "first_seen": "2026-12-22T19:16:38Z",
+   "last_verified": "2026-12-29T17:57:39Z",
+   "link_failures": 0,
+   "link_status": "HTTP 200",
+   "last_seen": "2026-12-29T17:57:39Z",
+   "precision": "CITY",
+   "location_source": "gazetteer",
+   "location_check": "PROVINCE_FROM_MAP",
+   "is_new": false,
+   "phase": "upcoming",
+   "corroboration": 1,
+   "confidence": {
+    "score": 20,
+    "level": "LOW",
+    "reasons": [
+     [
+      15,
+      "read by AI from the page text, then checked"
+     ],
+     [
+      -5,
+      "some AI-read details failed the checks and were dropped"
+     ],
+     [
+      20,
+      "official link answered in the last 72 hours"
+     ],
+     [
+      -10,
+      "no registration deadline stated"
+     ]
+    ]
+   },
+   "hold_reason": "no deadline or event date"
+  },
+  {
    "name": "TALISIK Hackathon Challenge 2026",
    "organizer": "Department of Science and Technology (DOST)",
    "mode": "unspecified",
@@ -1758,7 +1836,7 @@
    ],
    "id": "talisik-hackathon-challenge-2026-da879c",
    "first_seen": "2026-11-20T11:33:04Z",
-   "last_verified": "2026-12-29T09:29:57Z",
+   "last_verified": "2026-12-29T17:57:39Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-12-29T01:50:46Z",
@@ -1927,81 +2005,6 @@
    "carried_over": true
   },
   {
-   "name": "NeuroBuild AI Challenge Hackathon",
-   "organizer": "Mapúa Education Group (MEG) in collaboration with Arizona State University (ASU)",
-   "mode": "onsite",
-   "venue": "Mapúa University Makati campus",
-   "city": "Makati",
-   "province": "Metro Manila",
-   "country": "Philippines",
-   "lat": 14.5547,
-   "lon": 121.0244,
-   "start": null,
-   "end": null,
-   "deadline": null,
-   "deadline_is_estimate": true,
-   "eligibility": "Students from Mapúa University, Mapúa Malayan Colleges Laguna, and Mapúa Malayan Colleges Mindanao, including students from different academic disciplines (engineering, computer science, information technology, psychology, health sciences, medicine, and business)",
-   "themes": [
-    "AI",
-    "Neurodivergence",
-    "Accessible learning tools",
-    "Education"
-   ],
-   "prize": null,
-   "registration_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
-   "official_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
-   "registration_closed": null,
-   "category": "hackathon",
-   "results": "An interdisciplinary team of Mapúa University students won first place with 'Hey, ABI!'; second place went to Mapúa University team with 'Pawmigo'; third place went to Mapúa Malayan Colleges Laguna team with 'Lumi'.",
-   "ai_checks": [
-    "province 'Metro Manila' dropped: not in the page text"
-   ],
-   "extraction": "llm",
-   "source_id": "newsbytes",
-   "sources": [
-    {
-     "label": "NewsBytes.PH",
-     "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners"
-    }
-   ],
-   "id": "neurobuild-ai-challenge-hackathon-f4f865",
-   "first_seen": "2026-12-22T19:16:38Z",
-   "last_verified": "2026-12-29T09:29:57Z",
-   "link_failures": 0,
-   "link_status": "HTTP 200",
-   "last_seen": "2026-12-28T06:20:32Z",
-   "precision": "CITY",
-   "location_source": "gazetteer",
-   "location_check": "PROVINCE_FROM_MAP",
-   "is_new": false,
-   "phase": "upcoming",
-   "corroboration": 1,
-   "confidence": {
-    "score": 20,
-    "level": "LOW",
-    "reasons": [
-     [
-      15,
-      "read by AI from the page text, then checked"
-     ],
-     [
-      -5,
-      "some AI-read details failed the checks and were dropped"
-     ],
-     [
-      20,
-      "official link answered in the last 72 hours"
-     ],
-     [
-      -10,
-      "no registration deadline stated"
-     ]
-    ]
-   },
-   "hold_reason": "no deadline or event date",
-   "carried_over": true
-  },
-  {
    "name": "Cybersecurity Capture the Flag (CTF) University Tournament",
    "organizer": "Hexcore Labs PH",
    "mode": "onsite",
@@ -2113,9 +2116,9 @@
    ],
    "id": "bpi-d-a-t-a-wave-hackathon-summit-2025-41f2e4",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-27T23:49:14Z",
-   "link_failures": 4,
-   "link_status": "HTTP 503",
+   "last_verified": "2026-12-29T17:57:39Z",
+   "link_failures": 0,
+   "link_status": "HTTP 200",
    "last_seen": "2026-12-27T23:49:14Z",
    "precision": "NONE",
    "location_check": "NO_LOCATION",
@@ -2184,9 +2187,9 @@
    ],
    "id": "usher-technologies-1st-hackathon-competition-88c1ff",
    "first_seen": "2026-11-11T06:11:20Z",
-   "last_verified": "2026-12-27T23:49:14Z",
-   "link_failures": 4,
-   "link_status": "HTTP 503",
+   "last_verified": "2026-12-29T17:57:39Z",
+   "link_failures": 0,
+   "link_status": "HTTP 200",
    "last_seen": "2026-12-27T23:49:14Z",
    "precision": "NONE",
    "location_check": "N/A",
@@ -2609,7 +2612,7 @@
    ],
    "id": "asean-ai-hackathon-23e39c",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-29T09:29:57Z",
+   "last_verified": "2026-12-29T17:57:39Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2677,7 +2680,7 @@
    ],
    "id": "can-you-hackit-2026-cebu-95f618",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-29T09:29:57Z",
+   "last_verified": "2026-12-29T17:57:39Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-28T01:57:15Z",
@@ -2819,7 +2822,7 @@
    "id": "ph-s-biggest-5g-hackathon-41197d",
    "first_seen": "2026-11-03T00:48:31Z",
    "last_verified": null,
-   "link_failures": 175,
+   "link_failures": 176,
    "link_status": "HTTP 404",
    "last_seen": "2026-11-04T01:19:57Z",
    "precision": "NONE",
@@ -2841,7 +2844,7 @@
      ],
      [
       -10,
-      "official link failed 175 check(s)"
+      "official link failed 176 check(s)"
      ],
      [
       -10,
@@ -2895,7 +2898,7 @@
    ],
    "id": "decode-tomorrow-the-aboitiz-future-challenge-hackathon-b02b49",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-29T09:29:57Z",
+   "last_verified": "2026-12-29T17:57:39Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",
@@ -2971,7 +2974,7 @@
    ],
    "id": "egovph-hackathon-2026-4fb323",
    "first_seen": "2026-11-03T00:48:31Z",
-   "last_verified": "2026-12-29T09:29:57Z",
+   "last_verified": "2026-12-29T17:57:39Z",
    "link_failures": 0,
    "link_status": "HTTP 200",
    "last_seen": "2026-11-04T01:19:57Z",

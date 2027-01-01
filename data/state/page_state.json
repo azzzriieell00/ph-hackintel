@@ -1,100 +1,100 @@
 {
  "_source_runs": {
-  "tcon9-site": "2026-12-31T18:42:25Z",
-  "techconnect-aideathon-site": "2026-12-31T18:42:25Z",
-  "ctftime-ph": "2026-12-31T18:42:25Z",
-  "inquirer-tech": "2026-12-31T18:42:25Z",
-  "bitpinas": "2026-12-31T18:42:25Z",
-  "bitpinas-hackathon-tag": "2026-12-31T18:42:25Z",
-  "newsbytes": "2026-12-31T18:42:25Z",
-  "tribune": "2026-12-31T18:42:25Z",
-  "mindanao-gold-star": "2026-12-31T18:42:25Z",
-  "sunstar-hackathon-tag": "2026-12-31T18:42:25Z",
-  "cebu-daily-news": "2026-12-31T18:42:25Z",
-  "the-post": "2026-12-31T18:42:25Z",
-  "insiderph": "2026-12-31T18:42:25Z",
-  "pna-home": "2026-12-31T18:42:25Z",
-  "dost-asti": "2026-12-31T18:42:25Z",
-  "devcon": "2026-12-31T18:42:25Z",
-  "circuitrocks-events": "2026-12-31T18:42:25Z",
-  "rtu": "2026-12-31T18:42:25Z",
-  "upm": "2026-12-31T18:42:25Z",
-  "national-u": "2026-12-31T18:42:25Z",
-  "feutech": "2026-12-31T18:42:25Z",
-  "slu": "2026-12-31T18:42:25Z",
-  "hau": "2026-12-31T18:42:25Z",
-  "bicol-u": "2026-12-31T18:42:25Z",
-  "cit-u": "2026-12-31T18:42:25Z",
-  "su": "2026-12-31T18:42:25Z",
-  "chmsu": "2026-12-31T18:42:25Z",
-  "antique-spride": "2026-12-31T18:42:25Z",
-  "gsu-cst": "2026-12-31T18:42:25Z",
-  "uptacloban": "2026-12-31T18:42:25Z",
-  "vsu": "2026-12-31T18:42:25Z",
-  "adzu": "2026-12-31T18:42:25Z",
-  "imcc": "2026-12-31T18:42:25Z",
-  "upmin": "2026-12-31T18:42:25Z",
-  "usep-ic": "2026-12-31T18:42:25Z",
-  "usm": "2026-12-31T18:42:25Z",
-  "ndmc": "2026-12-31T18:42:25Z",
-  "carsu": "2026-12-31T18:42:25Z"
+  "tcon9-site": "2027-01-01T00:30:27Z",
+  "techconnect-aideathon-site": "2027-01-01T00:30:27Z",
+  "ctftime-ph": "2027-01-01T00:30:27Z",
+  "inquirer-tech": "2027-01-01T00:30:27Z",
+  "bitpinas": "2027-01-01T00:30:27Z",
+  "bitpinas-hackathon-tag": "2027-01-01T00:30:27Z",
+  "newsbytes": "2027-01-01T00:30:27Z",
+  "tribune": "2027-01-01T00:30:27Z",
+  "mindanao-gold-star": "2027-01-01T00:30:27Z",
+  "sunstar-hackathon-tag": "2027-01-01T00:30:27Z",
+  "cebu-daily-news": "2027-01-01T00:30:27Z",
+  "the-post": "2027-01-01T00:30:27Z",
+  "insiderph": "2027-01-01T00:30:27Z",
+  "pna-home": "2027-01-01T00:30:27Z",
+  "dost-asti": "2027-01-01T00:30:27Z",
+  "devcon": "2027-01-01T00:30:27Z",
+  "circuitrocks-events": "2027-01-01T00:30:27Z",
+  "rtu": "2027-01-01T00:30:27Z",
+  "upm": "2027-01-01T00:30:27Z",
+  "national-u": "2027-01-01T00:30:27Z",
+  "feutech": "2027-01-01T00:30:27Z",
+  "slu": "2027-01-01T00:30:27Z",
+  "hau": "2027-01-01T00:30:27Z",
+  "bicol-u": "2027-01-01T00:30:27Z",
+  "cit-u": "2027-01-01T00:30:27Z",
+  "su": "2027-01-01T00:30:27Z",
+  "chmsu": "2027-01-01T00:30:27Z",
+  "antique-spride": "2027-01-01T00:30:27Z",
+  "gsu-cst": "2027-01-01T00:30:27Z",
+  "uptacloban": "2027-01-01T00:30:27Z",
+  "vsu": "2027-01-01T00:30:27Z",
+  "adzu": "2027-01-01T00:30:27Z",
+  "imcc": "2027-01-01T00:30:27Z",
+  "upmin": "2027-01-01T00:30:27Z",
+  "usep-ic": "2027-01-01T00:30:27Z",
+  "usm": "2027-01-01T00:30:27Z",
+  "ndmc": "2027-01-01T00:30:27Z",
+  "carsu": "2027-01-01T00:30:27Z"
  },
  "_sites": {
   "ctftime-ph": {
-   "fetched_at": "2026-12-31T10:48:05Z"
+   "fetched_at": "2027-01-01T00:30:27Z"
   },
   "newsbytes": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": true,
    "feeds": [
     "https://newsbytes.ph/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z"
+   "search_at": "2027-01-01T00:30:27Z"
   },
   "tribune": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": false,
    "feeds": [],
    "search_at": "2026-12-04T16:57:51Z"
   },
   "mindanao-gold-star": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": false,
    "feeds": []
   },
   "cebu-daily-news": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": true,
    "feeds": [
     "https://cebudailynews.inquirer.net/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z",
+   "search_at": "2027-01-01T00:30:27Z",
    "home_error": "https://cebudailynews.inquirer.net/: HTTP 403"
   },
   "the-post": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": true,
    "feeds": [
     "https://thepost.net.ph/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z"
+   "search_at": "2027-01-01T00:30:27Z"
   },
   "insiderph": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": false,
    "feeds": []
   },
   "dost-asti": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": true,
    "feeds": [
     "https://asti.dost.gov.ph/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z",
+   "search_at": "2027-01-01T00:30:27Z",
    "home_error": "https://asti.dost.gov.ph/: robots.txt could not be read"
   },
   "devcon": {
-   "home_at": "2026-12-30T21:19:35Z",
+   "home_at": "2027-01-01T00:30:27Z",
    "wordpress": false,
    "feeds": []
   },
@@ -104,7 +104,7 @@
    "feeds": [
     "https://event.circuit.rocks/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z"
+   "search_at": "2027-01-01T00:30:27Z"
   },
   "rtu": {
    "home_at": "2026-12-31T10:48:05Z",
@@ -120,7 +120,7 @@
    "feeds": [
     "https://www.upm.edu.ph/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z"
+   "search_at": "2027-01-01T00:30:27Z"
   },
   "national-u": {
    "home_at": "2026-12-31T10:48:05Z",
@@ -137,7 +137,7 @@
    "feeds": [
     "https://www.slu.edu.ph/feed/"
    ],
-   "search_at": "2026-12-30T21:19:35Z"
+   "search_at": "2027-01-01T00:30:27Z"
   },
   "hau": {
    "home_at": "2026-12-31T10:48:05Z",
@@ -302,8 +302,8 @@
    ]
   },
   "https://newsbytes.ph/2026/10/28/ph-cybersecurity-team-tops-2026-cyber-sea-game/?utm_source=rss&utm_medium=rss&utm_campaign=ph-cybersecurity-team-tops-2026-cyber-sea-game": {
-   "hash": "44f07135e9984227",
-   "at": "2026-12-30T21:19:35Z",
+   "hash": "9374689e66760983",
+   "at": "2027-01-01T00:30:27Z",
    "events": []
   },
   "https://www.slu.edu.ph/2026/08/27/slu-reclaims-crown-at-the-hackforgov-5-cordillera-regional-competition/": {
@@ -726,8 +726,8 @@
    "events": []
   },
   "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners": {
-   "hash": "a3cb0ef5ca7e02b5",
-   "at": "2026-12-30T21:19:35Z",
+   "hash": "536cecf7d8cbb0c7",
+   "at": "2027-01-01T00:30:27Z",
    "events": [
     {
      "name": "NeuroBuild AI Challenge Hackathon",
@@ -743,18 +743,21 @@
      "end": null,
      "deadline": null,
      "deadline_is_estimate": true,
-     "eligibility": null,
+     "eligibility": "Mapúa University students from different academic disciplines including engineering, computer science, information technology, psychology, health sciences, medicine, and business",
      "themes": [
-      "Artificial Intelligence",
-      "Neurodivergence",
-      "Education Accessibility"
+      "AI",
+      "neurodivergence",
+      "dyslexia",
+      "autism",
+      "education",
+      "accessibility"
      ],
      "prize": null,
      "registration_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
      "official_url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
-     "registration_closed": null,
+     "registration_closed": true,
      "category": "hackathon",
-     "results": "Mapúa University interdisciplinary team won first place",
+     "results": "Mapúa University team won first place with 'Hey, ABI!', another Mapúa University team placed second with 'Pawmigo', and a Mapúa Malayan Colleges Laguna team took third place with 'Lumi'.",
      "ai_checks": [
       "province 'Metro Manila' dropped: not in the page text"
      ],
@@ -810,7 +813,7 @@
   "found": 1
  },
  "https://newsbytes.ph/2026/10/28/ph-cybersecurity-team-tops-2026-cyber-sea-game/?utm_source=rss&utm_medium=rss&utm_campaign=ph-cybersecurity-team-tops-2026-cyber-sea-game": {
-  "checked": "2026-12-30T21:19:35Z",
+  "checked": "2027-01-01T00:30:27Z",
   "found": 0
  },
  "https://cebudailynews.inquirer.net/781697/p15-m-mega-lotto-jackpot-of-nov-2-draw-won-by-lone-bettor": {
@@ -854,11 +857,11 @@
   "found": 0
  },
  "https://www.sunstar.com.ph/bacolod/business/phs-biggest-5g-hackathon-kicks-off-with-enablement-workshops": {
-  "checked": "2026-12-30T21:19:35Z",
+  "checked": "2027-01-01T00:30:27Z",
   "found": 0
  },
  "https://www.sunstar.com.ph/manila/business/aboitiz-group-holds-biggest-hackathon": {
-  "checked": "2026-12-30T21:19:35Z",
+  "checked": "2027-01-01T00:30:27Z",
   "found": 0
  },
  "https://www.rtu.edu.ph/rtu-ics-students-among-top-10-finalists-in-egovph-hackathon-2026/": {
@@ -1043,7 +1046,7 @@
   "found": 0
  },
  "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners": {
-  "checked": "2026-12-30T21:19:35Z",
+  "checked": "2027-01-01T00:30:27Z",
   "found": 1
  }
 }

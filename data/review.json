@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:43:27Z",
+ "generated_at": "2027-01-02T03:27:05Z",
  "items": [
   {
    "name": "HackForGov 2026 Region 13 CTF Regional Qualifying Round",
@@ -38,6 +38,12 @@
    "reason": "finished more than 62 days ago"
   },
   {
+   "name": "NeuroBuild AI Challenge Hackathon",
+   "id": "neurobuild-ai-challenge-hackathon-f4f865",
+   "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
+   "reason": "no deadline or event date"
+  },
+  {
    "name": "TALISIK Hackathon Challenge 2026",
    "id": "talisik-hackathon-challenge-2026-da879c",
    "url": "https://chmsu.edu.ph/it-students-qualify-as-finalists-in-talisik-hackathon-challenge-2026/",
@@ -72,12 +78,6 @@
    "id": "2026-data-ai-policy-apac-hackathon-financial-health-frontier-2026-11-4bab58",
    "url": "https://www.uptacloban.edu.ph/up-tacloban-team-advances-to-apac-hackathon-finals-on-financial-health/",
    "reason": "finished event without a confirmed Philippine venue (UNRESOLVED)"
-  },
-  {
-   "name": "NeuroBuild AI Challenge Hackathon",
-   "id": "neurobuild-ai-challenge-hackathon-f4f865",
-   "url": "https://newsbytes.ph/2026/12/22/mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners/?utm_source=rss&utm_medium=rss&utm_campaign=mapua-students-develop-ai-learning-tool-for-dyslexic-autistic-learners",
-   "reason": "no deadline or event date"
   },
   {
    "name": "2026 Cyber SEA Game",
